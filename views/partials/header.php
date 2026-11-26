@@ -32,10 +32,6 @@ $detectedRegion = (string) ($pricing['detected'] ?? 'US');
         <?php endforeach; ?>
       </select>
     </label>
-    <a class="mobile-open-app" data-pwa-open data-pwa-mobile-open hidden href="<?= e(url('/')) ?>">
-      <img src="<?= e(asset($site['logo'])) ?>?v=20261126y" alt="" width="22" height="22" class="open-app-icon" />
-      Open in app
-    </a>
     <a href="<?= e(url('/recommend')) ?>" class="mobile-cta-link">Get started</a>
   </nav>
   <div class="header-actions">
@@ -70,10 +66,6 @@ $detectedRegion = (string) ($pricing['detected'] ?? 'US');
       </select>
     </label>
     <a class="ghost-button header-search" href="<?= e(url('/search')) ?>">Search</a>
-    <a class="ghost-button header-open-app" data-pwa-open hidden href="<?= e(url('/')) ?>">
-      <img src="<?= e(asset($site['logo'])) ?>?v=20261126y" alt="" width="22" height="22" class="open-app-icon" />
-      Open in app
-    </a>
     <a class="primary-button header-cta" href="<?= e(url('/recommend')) ?>">Get started</a>
     <button
       class="menu-button"

@@ -18,7 +18,7 @@ if ($availability === '' || preg_match('/see\s+source|not\s+confirmed/i', $avail
 $categoryPath = $category === 'tablet' ? 'tablets' : ($category === 'watch' ? 'watches' : 'phones');
 $score = (float) ($device['score'] ?? 0);
 $updated = (string) ($device['lastUpdated'] ?? '');
-$updatedLabel = $updated !== '' ? date('M j, Y', strtotime($updated) ?: time()) : '—';
+$updatedLabel = $updated !== '' ? date('M j, Y', strtotime($updated) ?: time()) : '-';
 $related = is_array($related ?? null) ? $related : [];
 $scoreLabels = [
     'performance' => 'Performance',
@@ -85,7 +85,7 @@ foreach ($listedColors as $colorName) {
         $hasRealPhoto = true;
     }
 
-    // 2) GSMArena photo labeled with this color — only when no manufacturer finish set.
+    // 2) GSMArena photo labeled with this color - only when no manufacturer finish set.
     if ($matchedUrl === '' && !$hasOfficialFinishes) {
         foreach ($photos as $photo) {
             if (!is_array($photo)) {
@@ -104,7 +104,7 @@ foreach ($listedColors as $colorName) {
         }
     }
 
-    // 3) Black-like finishes need a real black still — never invent via tint.
+    // 3) Black-like finishes need a real black still - never invent via tint.
     if ($matchedUrl === '' && !$hasOfficialFinishes && \App\Services\ColorPhotos::requiresRealPhoto($label)) {
         foreach ($photos as $photo) {
             if (!is_array($photo)) {
@@ -255,7 +255,7 @@ $hasColors = $colorOptions !== [];
       <h1><?= e($displayTitle) ?></h1>
       <div class="score-price">
         <div class="score-price-score">
-          <strong><?= $score > 0 ? e(number_format($score, 1)) : '—' ?></strong>
+          <strong><?= $score > 0 ? e(number_format($score, 1)) : '-' ?></strong>
           <span>Analysis score</span>
         </div>
         <?php
@@ -326,7 +326,7 @@ $hasColors = $colorOptions !== [];
                       <?php elseif (!$hasStore): ?>
                         Not sold on Apple Store
                       <?php else: ?>
-                        —
+                        -
                       <?php endif; ?>
                     </td>
                     <td>
@@ -394,7 +394,7 @@ $hasColors = $colorOptions !== [];
         <ul><?php foreach ($pros as $item): ?><li><?= e((string) $item) ?></li><?php endforeach; ?></ul>
       </div>
       <div>
-        <span class="cons-icon">−</span>
+        <span class="cons-icon">-</span>
         <h3>Tradeoffs</h3>
         <ul><?php foreach ($cons as $item): ?><li><?= e((string) $item) ?></li><?php endforeach; ?></ul>
       </div>

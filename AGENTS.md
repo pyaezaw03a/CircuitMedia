@@ -1,4 +1,4 @@
-# Circuit Media — agent instructions
+# Circuit Media - agent instructions
 
 PHP 8.2 device-review site (XAMPP / shared hosting). Full project rules: @GEMINI.md
 
@@ -14,7 +14,7 @@ Antigravity also loads `.agents/rules/` and `.agents/workflows/`.
 - Config: `config/config.php` + `config/env.php` (gitignored)
 - CSS served: `assets/css/app.css` (source: `assets/css/globals.source.css`)
 - JS: `assets/js/app.js`
-- `_reference_next/` is the old Next.js app — reference only
+- `_reference_next/` is the old Next.js app - reference only
 
 ## Must follow
 

@@ -92,7 +92,7 @@ final class GsmArena
                     $devices = self::searchBrandCatalog($match['brand'], $match['remainder']);
                 }
             }
-            // Specs API search often lags GSMArena homepage — match latest slugs by tokens.
+            // Specs API search often lags GSMArena homepage - match latest slugs by tokens.
             if ($devices === []) {
                 $devices = self::searchLatestSlugFallback($query, $tokens);
             }

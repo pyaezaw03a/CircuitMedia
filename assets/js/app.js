@@ -17,7 +17,7 @@
       .replace(/>/g, "&gt;")
       .replace(/"/g, "&quot;");
 
-  /* Mascot API — PHP equivalent of <Mascot state="…" message="…" /> */
+  /* Mascot API - PHP equivalent of <Mascot state="…" message="…" /> */
   const mascotFiles = {
     welcome: "welcome",
     loading: "loading",
@@ -103,7 +103,7 @@
     media.classList.add(isDetail ? "news-detail-media--mascot" : "news-card-media--mascot");
     media.innerHTML = renderMascot(
       state,
-      isDetail ? "Story image unavailable — open the full article below." : false,
+      isDetail ? "Story image unavailable - open the full article below." : false,
       {
         size: isDetail ? "md" : "sm",
         class: isDetail ? "" : "news-card-mascot",
@@ -133,7 +133,7 @@
     const boot = window.CM_PRICING || {};
     const mode = boot.mode || "auto";
     const detected = boot.detected || "US";
-    // Auto must always follow detected country — boot.region can lag behind.
+    // Auto must always follow detected country - boot.region can lag behind.
     const region = mode === "auto" ? detected || boot.region || "US" : boot.region || "US";
     return {
       mode,
@@ -341,7 +341,7 @@
   };
 
   const detectClientCountry = async () => {
-    // Prefer browser-side geo — shared hosting IP/CDN country is often wrong.
+    // Prefer browser-side geo - shared hosting IP/CDN country is often wrong.
     try {
       const trace = await fetch("https://www.cloudflare.com/cdn-cgi/trace", { credentials: "omit" }).then((r) => r.text());
       const loc = (trace.match(/(?:^|\n)loc=([A-Z]{2})/i) || [])[1];
@@ -464,7 +464,7 @@
     document.documentElement.classList.toggle("nav-open", open);
     document.body.style.overflow = open ? "hidden" : "";
   };
-  // Always start unlocked — never leave a stale overlay from a prior open state.
+  // Always start unlocked - never leave a stale overlay from a prior open state.
   setOpen(false);
   menuBtn?.addEventListener("click", () => setOpen(!nav.classList.contains("is-open")));
   backdrop?.addEventListener("click", () => setOpen(false));
@@ -481,7 +481,7 @@
     if (document.visibilityState === "hidden") setOpen(false);
   });
 
-  /* ——— Theme (system / light / dark) ——— */
+  /* --- Theme (system / light / dark) --- */
   const THEME_KEY = "cm-theme";
   const themeToggle = document.querySelector("[data-theme-toggle]");
   const themeMq = window.matchMedia("(prefers-color-scheme: dark)");
@@ -544,7 +544,7 @@
     themeMq.addListener(onSystemTheme);
   }
 
-  /* ——— Recommend ——— */
+  /* --- Recommend --- */
   const recommendForm = document.getElementById("recommend-form");
   const recommendOut = document.getElementById("recommend-results");
   const recommendError = document.getElementById("recommend-error");
@@ -734,7 +734,7 @@
     }
   });
 
-  /* ——— Compare (workers.dev parity) ——— */
+  /* --- Compare (workers.dev parity) --- */
   const compareRoot = document.querySelector("[data-cm-compare]");
   const compareTable = document.getElementById("compare-table");
   const compareError = document.getElementById("compare-error");
@@ -876,7 +876,7 @@
 
       const yesNo = list.map((item) => {
         const t = String(item?.value || "").trim().toLowerCase();
-        if (!t || t === "not listed" || t === "—" || t === "-") return null;
+        if (!t || t === "not listed" || t === "-" || t === "-") return null;
         if (/^(no|none|n\/a)$/i.test(t)) return 0;
         if (/^(yes|true)$/i.test(t)) return 1;
         return null;
@@ -1088,7 +1088,7 @@
           return `<div class="compare-product ${index === winnerIndex ? "priority-winner" : ""}" data-device-col="${index}">
             <div class="compare-photo">${img}</div>
             ${pickerMarkup(`slot-${index}`, device, selectedIds.filter((_, i) => i !== index))}
-            <strong>${device.score != null ? Number(device.score).toFixed(1) : "—"}</strong>
+            <strong>${device.score != null ? Number(device.score).toFixed(1) : "-"}</strong>
             <small class="js-price" data-price-usd="${device.startingPrice != null ? esc(String(device.startingPrice)) : ""}" data-price-mode="card">${esc(money(device.startingPrice))}</small>
             ${sourceChipHtml(device)}
             ${
@@ -1120,14 +1120,14 @@
         ? `<strong>Best for ${esc(activePriorityLabel.toLowerCase())}: ${esc(compareNameOf(winner))}</strong>
            <span>${esc(
              firstPersonTake(winner, activePriority) ||
-               `I'd pick the ${compareNameOf(winner)} for ${activePriorityLabel.toLowerCase()} in this group — that's the one I'd actually keep.`
+               `I'd pick the ${compareNameOf(winner)} for ${activePriorityLabel.toLowerCase()} in this group - that's the one I'd actually keep.`
            )}</span>`
         : `<strong>Not enough evidence for a ${esc(activePriorityLabel.toLowerCase())} verdict.</strong>
            <span>I'd wait until these models have a complete record before calling a winner.</span>`;
 
       compareTable.innerHTML = `
         <div class="compare-toolbar">
-          <div class="compare-corner"><strong>${devices.length} devices</strong><span>Search to pick 2–4 models</span></div>
+          <div class="compare-corner"><strong>${devices.length} devices</strong><span>Search to pick 2-4 models</span></div>
           ${addBtn}
         </div>
         <div class="compare-devices">${products}${draft}</div>
@@ -1458,7 +1458,7 @@
     syncCompareUrl();
   }
 
-  /* ——— Reviews / admin (unchanged behavior) ——— */
+  /* --- Reviews / admin (unchanged behavior) --- */
   const reviewForm = document.getElementById("user-review-form");
   reviewForm?.addEventListener("submit", async (event) => {
     event.preventDefault();
@@ -1477,7 +1477,7 @@
       });
       if (status) {
         status.hidden = false;
-        status.textContent = "Thanks — your review is pending moderation.";
+        status.textContent = "Thanks - your review is pending moderation.";
       }
       reviewForm.reset();
     } catch (err) {
@@ -1723,7 +1723,7 @@
     takeDeferredPrompt();
     const inApp = displayInstalled();
 
-    // Already running as the installed app — never show install/open chrome.
+    // Already running as the installed app - never show install/open chrome.
     if (inApp) {
       markInstalled();
       rootEl.classList.add("cm-pwa-standalone");
@@ -1750,7 +1750,7 @@
       return;
     }
 
-    // Not installed — always show Install (native prompt when available, guide otherwise).
+    // Not installed - always show Install (native prompt when available, guide otherwise).
     clearInstalledMark();
     setHidden(openButtons, true);
     rootEl.classList.add("cm-pwa-installable");
@@ -1808,7 +1808,7 @@
       return;
     }
 
-    // No native prompt available yet — show short install steps.
+    // No native prompt available yet - show short install steps.
     if (iosSheet) {
       iosSheet.hidden = false;
     }
@@ -1895,7 +1895,7 @@
           window.CM_DEFERRED_PROMPT = null;
           markInstalled();
         } else if (!canInstall) {
-          // Confirmed not installed — allow Install to return after uninstall.
+          // Confirmed not installed - allow Install to return after uninstall.
           clearInstalledMark();
         }
         syncPwaUi();

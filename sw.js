@@ -1,4 +1,4 @@
-/* Circuit Media service worker — minimal, installable */
+/* Circuit Media service worker - minimal, installable */
 const CACHE_VERSION = "cm-pwa-v6";
 const PRECACHE = [
   "./icon-192.png?v=20261126y",
@@ -32,7 +32,7 @@ self.addEventListener("fetch", (event) => {
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
 
-  // Do not intercept API/media or documents — avoids caching antibot HTML shells.
+  // Do not intercept API/media or documents - avoids caching antibot HTML shells.
   if (
     url.pathname.includes("/api/") ||
     url.pathname.includes("/media/") ||

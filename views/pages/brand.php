@@ -12,7 +12,7 @@ $deviceCount = (int) ($result['total'] ?? $result['brand']['deviceCount'] ?? 0);
     <div class="shell">
       <span class="section-kicker lime">Live brand catalog</span>
       <h1><?= e($brandName) ?><mark>.</mark></h1>
-      <p>All <?= e(number_format($deviceCount)) ?> devices listed under <?= e($brandName) ?> — phones, tablets and wearables, with live specs and photos.</p>
+      <p>All <?= e(number_format($deviceCount)) ?> devices listed under <?= e($brandName) ?> - phones, tablets and wearables, with live specs and photos.</p>
       <div class="category-meta">
         <span><?= e(number_format($deviceCount)) ?> devices</span>
         <span>Paginated live</span>

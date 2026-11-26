@@ -20,7 +20,7 @@ $officialJson = json_encode($priced['officialByRegion'] ?? [], JSON_UNESCAPED_SL
 $compareHref = compare_devices_url([$device]);
 $accent = (string) ($device['accent'] ?? '#ff7a3d');
 
-// Packshot media (3rd-design style): single/packshot still via helpers — never invent.
+// Packshot media (3rd-design style): single/packshot still via helpers - never invent.
 $photos = is_array($device['photos'] ?? null) ? $device['photos'] : [];
 $primary = (string) ($device['image']['url'] ?? '');
 $cardHint = (string) ($device['image']['cardUrl'] ?? '');
@@ -54,10 +54,10 @@ $fallbackSrc = device_showcase_asset($category);
   <div class="device-card-body">
     <div class="eyebrow-row">
       <span><?= e($brand) ?></span>
-      <strong><?= $score > 0 ? e(number_format($score, 1)) : '—' ?></strong>
+      <strong><?= $score > 0 ? e(number_format($score, 1)) : '-' ?></strong>
     </div>
     <h3><a href="<?= e($href) ?>"><?= e($model) ?></a></h3>
-    <p><?= e((string) ($device['summary'] ?? ($name . ' — open for full specifications and photos.'))) ?></p>
+    <p><?= e((string) ($device['summary'] ?? ($name . ' - open for full specifications and photos.'))) ?></p>
     <div class="device-card-meta">
       <span
         class="js-price"
@@ -67,7 +67,7 @@ $fallbackSrc = device_showcase_asset($category);
         data-apple-key="<?= e((string) ($priced['appleKey'] ?? '')) ?>"
         data-official-prices="<?= e($officialJson) ?>"
       ><?= e($priceLabel) ?></span>
-      <span><?= e($year !== '' ? $year : '—') ?></span>
+      <span><?= e($year !== '' ? $year : '-') ?></span>
     </div>
     <div class="card-actions">
       <a class="text-link" href="<?= e($href) ?>">Specs &amp; photos <span>↗</span></a>

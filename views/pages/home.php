@@ -19,20 +19,20 @@ $updated = array_slice($popular, 0, 4);
         Circuit Media
         <span>Real context for smarter tech choices.</span>
       </h1>
-      <p>
-        Live specs and photos for <?= e(number_format((int) $totalDevices)) ?> phones, tablets and watches across <?= e((string) $brandCount) ?> brands —
-        with recommendations you can audit.
+      <p class="hero-lede">
+        Live specs and photos for <?= e(number_format((int) $totalDevices)) ?> phones, tablets, and watches across <?= e((string) $brandCount) ?> brands, with recommendations you can audit.
       </p>
-      <div class="hero-actions">
-        <a class="primary-button" href="<?= e(url('/recommend')) ?>">Get started →</a>
-        <a class="soft-button" href="<?= e(url('/compare')) ?>">How compare works</a>
+      <div class="hero-toolbar">
+        <div class="hero-actions">
+          <a class="primary-button" href="<?= e(url('/recommend')) ?>">Get started</a>
+          <a class="ghost-button" href="<?= e(url('/compare')) ?>">Compare devices</a>
+        </div>
+        <form class="search-box hero-search" action="<?= e(url('/search')) ?>" method="get">
+          <span aria-hidden="true">⌕</span>
+          <input type="search" name="q" placeholder="Search phones, tablets, watches…" aria-label="Search catalog" />
+          <button type="submit">Search</button>
+        </form>
       </div>
-      <a class="hero-video-link" href="<?= e(url('/search')) ?>"><span aria-hidden="true">▶</span> Search the live catalog</a>
-      <form class="search-box" action="<?= e(url('/search')) ?>" method="get">
-        <span aria-hidden="true">⌕</span>
-        <input type="search" name="q" placeholder="Search phones, tablets, watches…" aria-label="Search catalog" />
-        <button type="submit" class="primary-button">Search</button>
-      </form>
     </div>
     <div class="hero-visual">
       <div class="hero-visual-frame">
@@ -50,7 +50,7 @@ $updated = array_slice($popular, 0, 4);
 
   <section class="quick-categories shell" aria-label="Browse categories">
     <a href="<?= e(url('/devices')) ?>"><span class="category-glyph phone-glyph">▦</span><div><strong>Devices</strong><small>Phones, tablets &amp; watches</small></div><b>↗</b></a>
-    <a href="<?= e(url('/phones')) ?>"><span class="category-glyph phone-glyph">▯</span><div><strong>Phones</strong><small>Live smartphones catalog</small></div><b>↗</b></a>
+    <a href="<?= e(url('/phones')) ?>"><span class="category-glyph phone-glyph">▣</span><div><strong>Phones</strong><small>Live smartphones catalog</small></div><b>↗</b></a>
     <a href="<?= e(url('/brands')) ?>"><span class="category-glyph tablet-glyph">▦</span><div><strong>Brands</strong><small><?= e((string) $brandCount) ?> manufacturers covered</small></div><b>↗</b></a>
     <a href="<?= e(url('/recommend')) ?>"><span class="category-glyph watch-glyph">◉</span><div><strong>Recommend</strong><small>Match a device to your use</small></div><b>↗</b></a>
   </section>
@@ -115,7 +115,7 @@ $updated = array_slice($popular, 0, 4);
       <div class="compare-copy">
         <span class="section-kicker">Decision engine</span>
         <h2>Tell us how you use it.<br />We'll shortlist it.</h2>
-        <p>Pick a use case—gaming, photography, battery, budget—set your budget, and get ranked recommendations with the exact spec evidence behind each pick.</p>
+        <p>Pick a use case-gaming, photography, battery, budget-set your budget, and get ranked recommendations with the exact spec evidence behind each pick.</p>
         <a class="primary-button" href="<?= e(url('/recommend')) ?>">Get my recommendation <span>↗</span></a>
       </div>
       <div class="comparison-preview">
@@ -131,7 +131,7 @@ $updated = array_slice($popular, 0, 4);
         </div>
         <div class="preview-row"><span>Why</span><b>Weighted spec scoring</b><b class="winner">Explainable facts</b></div>
         <div class="preview-row"><span>Fit</span><b>Use-case match</b><b>Budget aware</b></div>
-        <small class="preview-disclaimer">Rankings change with your priorities — and we show the math.</small>
+        <small class="preview-disclaimer">Rankings change with your priorities - and we show the math.</small>
       </div>
     </div>
   </section>
@@ -169,7 +169,7 @@ $updated = array_slice($popular, 0, 4);
             <h3><?= e((string) ($review['title'] ?? 'Lab analysis')) ?></h3>
             <p>
               <?php if ($device): ?>
-                <?= e(trim(($device['brand'] ?? '') . ' ' . ($device['model'] ?? ''))) ?> —
+                <?= e(trim(($device['brand'] ?? '') . ' ' . ($device['model'] ?? ''))) ?> -
               <?php endif; ?>
               <?= e((string) ($review['excerpt'] ?? '')) ?>
             </p>
@@ -186,7 +186,7 @@ $updated = array_slice($popular, 0, 4);
       <div>
         <span class="section-kicker">Buy smarter</span>
         <h2>Best by budget</h2>
-        <p>Browse devices by price band — regional pricing varies.</p>
+        <p>Browse devices by price band - regional pricing varies.</p>
       </div>
     </div>
     <div class="budget-grid">

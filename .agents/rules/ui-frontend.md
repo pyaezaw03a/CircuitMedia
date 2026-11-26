@@ -16,11 +16,11 @@ description: Layout, CSS, JS, and visual conventions when editing Circuit Media 
 
 `views/layouts/main.php` wraps every page:
 
-- `.site-frame` — `width: min(1280px, 100%)`, `--page-inline` padding
+- `.site-frame` - `width: min(1280px, 100%)`, `--page-inline` padding
 - Header `views/partials/header.php`, footer `views/partials/footer.php`
 - SEO: canonical, OG, JSON-LD Organization + WebSite
 - Theme color light `#FFFFFF` / dark `#0B0B10`
-- CSS `assets/css/app.css`, JS `assets/js/app.js` — bump `?v=` in the layout when changing either
+- CSS `assets/css/app.css`, JS `assets/js/app.js` - bump `?v=` in the layout when changing either
 
 Device grids use `views/partials/device-card.php`. Reuse it; do not fork card markup per page unless the design truly differs.
 
@@ -29,16 +29,16 @@ Device grids use `views/partials/device-card.php`. Reuse it; do not fork card ma
 - Tokens in `:root` and `:root[data-theme="dark"]`: `--bg --surface --surface-2 --ink --muted --line --orange --header-h --page-inline`.
 - Source of truth for new rules: `assets/css/globals.source.css`. The served file is `assets/css/app.css` (synced/compiled). **Update both** or the live site will not change.
 - Prefer existing classes (`.primary-button`, `.ghost-button`, `.icon-button`, device/hero/card classes) over new one-off CSS.
-- Respect `overflow-x: clip` on html/body. Content must not hug the viewport — use `--page-inline`.
+- Respect `overflow-x: clip` on html/body. Content must not hug the viewport - use `--page-inline`.
 - Light and dark must both work. Do not hardcode `#fff` / `#000` for surfaces; use variables.
 
 ## JS
 
 Vanilla IIFE in `assets/js/app.js`. Globals:
 
-- `window.CM_BASE` — subdirectory prefix
-- `window.CM_PRICING` — region, rates, CEIR, disclaimer
-- `window.CM_DEFERRED_PROMPT` — PWA install
+- `window.CM_BASE` - subdirectory prefix
+- `window.CM_PRICING` - region, rates, CEIR, disclaimer
+- `window.CM_DEFERRED_PROMPT` - PWA install
 
 Hooks (data attributes, not IDs where possible):
 
@@ -56,7 +56,7 @@ Escape dynamic HTML with the local `esc()` helper. `fetch` via the `api()` wrapp
 | Home | `views/pages/home.php` | Popular + latest from live featured |
 | Category | `category.php` | phones/tablets/watches/devices |
 | Device | `device.php` | Hero, color chips, scores, reviewer take, spec groups |
-| Compare | `compare.php` | 2–4 columns, query `devices=` |
+| Compare | `compare.php` | 2-4 columns, query `devices=` |
 | Recommend | `recommend.php` | Scenario wizard |
 | Search | `search.php` | `q` query |
 | News | `news.php`, `news-detail.php` | RSS cards |

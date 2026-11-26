@@ -109,7 +109,7 @@ final class FinishMedia
         }
         $info = @getimagesize($url);
         if (!is_array($info)) {
-            // Can't probe — allow; ensureCached still rejects tiny bytes at serve time.
+            // Can't probe - allow; ensureCached still rejects tiny bytes at serve time.
             return true;
         }
         $w = (int) ($info[0] ?? 0);
@@ -219,7 +219,7 @@ final class FinishMedia
             CURLOPT_CONNECTTIMEOUT => 6,
             CURLOPT_TIMEOUT => 25,
             CURLOPT_HTTPHEADER => [
-                // Prefer JPEG/PNG — avoid WebP/AVIF which GD often cannot decode.
+                // Prefer JPEG/PNG - avoid WebP/AVIF which GD often cannot decode.
                 'Accept: image/jpeg,image/png,image/*;q=0.8,*/*;q=0.5',
                 'User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36',
             ],
@@ -253,7 +253,7 @@ final class FinishMedia
         }
 
         [$br, $bg, $bb] = self::backdropRgb($src, $w, $h);
-        // Distance threshold — white/black studios are uniform; stay strict so dark
+        // Distance threshold - white/black studios are uniform; stay strict so dark
         // phone bodies aren't treated as empty.
         $tol = 38;
 
@@ -324,7 +324,7 @@ final class FinishMedia
     }
 
     /**
-     * Average RGB of the four corners — Apple white / Samsung black studio.
+     * Average RGB of the four corners - Apple white / Samsung black studio.
      *
      * @param \GdImage $src
      * @return array{0:int,1:int,2:int}

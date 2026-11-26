@@ -183,7 +183,7 @@ function slugify(string $text): string
 }
 
 /**
- * Human device title for UI — never show raw URL slugs like apple-iphone-18-pro-max-14716.
+ * Human device title for UI - never show raw URL slugs like apple-iphone-18-pro-max-14716.
  */
 function device_display_title(string $brand, string $model, string $name = '', string $slug = ''): string
 {
@@ -394,7 +394,7 @@ function resolve_compare_ref(string $ref): ?array
             : $exact;
     }
 
-    // Live GSMArena search — better for older / uncached names like "Xiaomi 12".
+    // Live GSMArena search - better for older / uncached names like "Xiaomi 12".
     try {
         $live = \App\Services\LiveCatalog::liveSearch($ref, 1, 12);
         $devices = is_array($live['devices'] ?? null) ? $live['devices'] : [];
@@ -567,7 +567,7 @@ function mascot(string $state, string|false|null $message = null, array $options
     if (!isset($map[$key])) {
         $key = 'assistant';
     }
-    // Pass false (or options['silent']) to render art only — no caption.
+    // Pass false (or options['silent']) to render art only - no caption.
     if (array_key_exists('silent', $options) && $options['silent']) {
         $message = '';
     } elseif ($message === false) {
@@ -607,7 +607,7 @@ function mascot(string $state, string|false|null $message = null, array $options
 
 /**
  * First real catalog photo for cards / compact “small banner” media.
- * Uses the same proxy helpers as the hero — never invents images.
+ * Uses the same proxy helpers as the hero - never invents images.
  *
  * @param list<array<string,mixed>|string> $photos
  */
@@ -849,7 +849,7 @@ function color_swatch_map(): array
 
 /**
  * Approximate CSS hex for a device color label (used by color swatches).
- * Never invent random hash colors — unknowns fall back to neutral gray.
+ * Never invent random hash colors - unknowns fall back to neutral gray.
  */
 function color_swatch_hex(string $label): string
 {
@@ -883,7 +883,7 @@ function color_swatch_hex(string $label): string
         return $map[$name];
     }
 
-    // Keyword heuristics for fancy marketing names (never hash — hashes looked like red/green noise).
+    // Keyword heuristics for fancy marketing names (never hash - hashes looked like red/green noise).
     if (preg_match('/\b(noir|shadow|phantom|onyx|eclipse)\b/', $key)) {
         return '#1a1a1a';
     }
@@ -938,7 +938,7 @@ function color_wash_mode(string $label, string $hex, ?string $baseFamily = null)
         && $baseFamily !== ''
         && !color_families_compatible($baseFamily, $labelFamily);
 
-    // Only real black finishes get the dark wash — never invent a black look for
+    // Only real black finishes get the dark wash - never invent a black look for
     // Midnight Blue, Phantom Navy, random dark hexes, etc.
     if (preg_match('/\bblack\b/', $key)
         || preg_match('/\b(obsidian|jet\s*black|space\s*black|phantom\s*black|carbon|silhouette|dark\s*knight)\b/', $key)
@@ -962,7 +962,7 @@ function color_wash_mode(string $label, string $hex, ?string $baseFamily = null)
         $max = max($r, $g, $b);
         $min = min($r, $g, $b);
         if ($max - $min < 18) {
-            // Neutral unknown tones stay metal/light — never auto-promote to black.
+            // Neutral unknown tones stay metal/light - never auto-promote to black.
             return $max > 200 ? ($conflicts ? 'recolor' : 'light') : 'metal';
         }
     }
@@ -1356,7 +1356,7 @@ function device_hero_photo_url(?string $primary, array $photos = []): string
 }
 
 /**
- * Card / compare / recommend thumbnail — one device, not a color lineup.
+ * Card / compare / recommend thumbnail - one device, not a color lineup.
  *
  * @param list<array<string,mixed>> $photos
  */

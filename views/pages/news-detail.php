@@ -46,7 +46,7 @@ $dateLabel = $published !== '' ? date('M j, Y', strtotime($published) ?: time())
     </figure>
     <?php else: ?>
     <figure class="news-detail-media news-detail-media--mascot">
-      <?= mascot('empty', 'Story image unavailable — open the full article below.', ['size' => 'md']) ?>
+      <?= mascot('empty', 'Story image unavailable - open the full article below.', ['size' => 'md']) ?>
     </figure>
     <?php endif; ?>
 

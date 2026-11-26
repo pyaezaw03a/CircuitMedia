@@ -123,7 +123,7 @@ final class Search
                 $score += 20;
                 continue;
             }
-            // Specs/summary: whole-token substring only (never compacted — "s26"
+            // Specs/summary: whole-token substring only (never compacted - "s26"
             // falsely matches dimensions like "260 x …").
             if (self::isDistinctiveToken($token)
                 && (self::hasWord($specs, $token) || self::hasWord($summary, $token))) {

@@ -18,7 +18,7 @@ $copy = match ($category) {
     'phone' => [
         'title' => 'Phones',
         'kicker' => 'Pocket computers',
-        'description' => 'Flagship cameras, battery-first bargains, and everything between — compared with evidence.',
+        'description' => 'Flagship cameras, battery-first bargains, and everything between - compared with evidence.',
         'catalogTitle' => 'All smartphones',
         'heroClass' => 'category-phone',
     ],
@@ -32,14 +32,14 @@ $copy = match ($category) {
     'watch' => [
         'title' => 'Watches',
         'kicker' => 'Wearable intelligence',
-        'description' => 'Health sensors, fitness tools, battery life and compatibility — verified side by side.',
+        'description' => 'Health sensors, fitness tools, battery life and compatibility - verified side by side.',
         'catalogTitle' => 'All smartwatches',
         'heroClass' => 'category-watch',
     ],
     default => [
         'title' => 'Devices',
         'kicker' => 'Full live catalog',
-        'description' => 'Phones, tablets, and watches in one place — filter by type, then open any model for live specs and photos.',
+        'description' => 'Phones, tablets, and watches in one place - filter by type, then open any model for live specs and photos.',
         'catalogTitle' => 'All devices',
         'heroClass' => 'category-phone',
     ],
@@ -47,8 +47,8 @@ $copy = match ($category) {
 
 $filters = [
     ['key' => 'all', 'label' => 'All devices', 'glyph' => '▦', 'glyphClass' => 'phone-glyph', 'href' => url('/devices')],
-    ['key' => 'phone', 'label' => 'Phones', 'glyph' => '▯', 'glyphClass' => 'phone-glyph', 'href' => url('/devices?category=phone')],
-    ['key' => 'tablet', 'label' => 'Tablets', 'glyph' => '▭', 'glyphClass' => 'tablet-glyph', 'href' => url('/devices?category=tablet')],
+    ['key' => 'phone', 'label' => 'Phones', 'glyph' => '▣', 'glyphClass' => 'phone-glyph', 'href' => url('/devices?category=phone')],
+    ['key' => 'tablet', 'label' => 'Tablets', 'glyph' => '▤', 'glyphClass' => 'tablet-glyph', 'href' => url('/devices?category=tablet')],
     ['key' => 'watch', 'label' => 'Watches', 'glyph' => '◉', 'glyphClass' => 'watch-glyph', 'href' => url('/devices?category=watch')],
 ];
 

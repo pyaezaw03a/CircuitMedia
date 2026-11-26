@@ -33,7 +33,7 @@ partial('device-card', ['device' => $device]);
 - `view()` extracts `$data`, captures the page, then wraps `views/layouts/main.php`.
 - Always escape: `<?= e($value) ?>`.
 - Links: `url('/phones/slug')`, `asset('assets/css/app.css')`, `absolute_url()` for canonical/OG/JSON-LD.
-- Device hrefs: `device_path($device)` — `/phones|tablets|watches/{slug}`.
+- Device hrefs: `device_path($device)` - `/phones|tablets|watches/{slug}`.
 
 ## Config
 
@@ -44,10 +44,10 @@ partial('device-card', ['device' => $device]);
 
 ## HTTP helpers
 
-- `App\Http\Request` — query, JSON body, IP, request id
-- `App\Http\JsonResponse` — `{data, meta}` success envelope
-- `App\Http\RateLimiter` — file-backed, `data/rate_limits/`
-- `App\Http\AdminAuth` — Bearer `admin_api_token` for `/api/admin/*`
+- `App\Http\Request` - query, JSON body, IP, request id
+- `App\Http\JsonResponse` - `{data, meta}` success envelope
+- `App\Http\RateLimiter` - file-backed, `data/rate_limits/`
+- `App\Http\AdminAuth` - Bearer `admin_api_token` for `/api/admin/*`
 
 ## Database
 
@@ -63,6 +63,6 @@ partial('device-card', ['device' => $device]);
 ## Do not
 
 - Add a framework, npm app, or TypeScript frontend.
-- Put business logic in views — keep it in `src/Services`.
+- Put business logic in views - keep it in `src/Services`.
 - Echo JSON from page controllers; use `JsonResponse`.
 - Hardcode the XAMPP subdirectory in templates.

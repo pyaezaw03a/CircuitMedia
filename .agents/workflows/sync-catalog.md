@@ -18,4 +18,4 @@ Apple prices:
 /Applications/XAMPP/xamppfiles/bin/php bin/refresh_apple_prices.php
 ```
 
-Do not scrape GSMArena HTML from the agent. Use `GsmArena` + `CatalogSync`. After ingest, open `/search` or the device URL and confirm title, photo, and specs — not a raw slug.
+Do not scrape GSMArena HTML from the agent. Use `GsmArena` + `CatalogSync`. After ingest, open `/search` or the device URL and confirm title, photo, and specs - not a raw slug.

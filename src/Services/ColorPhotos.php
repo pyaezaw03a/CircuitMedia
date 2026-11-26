@@ -85,10 +85,10 @@ final class ColorPhotos
         }
 
         // Drop unusable manufacturer chips. Do NOT invent finishes by slicing
-        // GSMArena color lineups — those crops look worse than a shared hero.
+        // GSMArena color lineups - those crops look worse than a shared hero.
         $map = self::filterUsableFinishes($map);
 
-        // Never cache empty maps for a week — scrape failures would lock devices out.
+        // Never cache empty maps for a week - scrape failures would lock devices out.
         if ($map !== []) {
             self::writeCache($cacheKey, $map);
         }
@@ -312,7 +312,7 @@ final class ColorPhotos
         if (is_string($html) && $html !== '') {
             $map = self::parseAppleFinishHtml($html);
         }
-        // Discontinued shop pages redirect away — build CDN URLs from catalog colors.
+        // Discontinued shop pages redirect away - build CDN URLs from catalog colors.
         if ($map === []) {
             $map = self::appleFinishImagesFromCatalog($model, $listedColors);
         }
@@ -617,7 +617,7 @@ final class ColorPhotos
     private static function parseXiaomiFinishHtml(string $html, array $listedColors): array
     {
         $map = [];
-        // Named stills: black_out.png, green_out.png, … (product pages only — skip nav/icons).
+        // Named stills: black_out.png, green_out.png, … (product pages only - skip nav/icons).
         if (preg_match_all(
             '#https://i0[12]\.appmifile\.com/(?:mi-com-product|[^"\']*fly-birds)[^"\']+?/([a-z][a-z0-9_-]*)_out\.(?:png|jpe?g)#i',
             $html,
@@ -639,7 +639,7 @@ final class ColorPhotos
             'Black', 'White', 'Green', 'Blue', 'Lilac', 'Pink', 'Gold', 'Silver',
             'Liquid Silver', 'Titanium', 'Gray', 'Grey', 'Purple',
         ];
-        // Always try Liquid Silver — catalog often shortens it to "Silver".
+        // Always try Liquid Silver - catalog often shortens it to "Silver".
         if (!in_array('Liquid Silver', $labels, true)) {
             $labels[] = 'Liquid Silver';
         }

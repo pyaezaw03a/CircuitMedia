@@ -75,7 +75,7 @@ final class ColorStills
 
     /**
      * Crop a dual front/back composite to the primary (usually rear) device and
-     * return a public still URL. Used sparingly — never for multi-phone lineups.
+     * return a public still URL. Used sparingly - never for multi-phone lineups.
      */
     public static function isolateHeroStill(string $sourceUrl): string
     {
@@ -83,7 +83,7 @@ final class ColorStills
         if ($sourceUrl === '' || self::isStillUrl($sourceUrl)) {
             return $sourceUrl;
         }
-        // Never "clean" an obvious multi-phone lineup into a canvas — it looks worse.
+        // Never "clean" an obvious multi-phone lineup into a canvas - it looks worse.
         if (self::lineupCandidateScore($sourceUrl) >= 40) {
             return '';
         }
@@ -97,7 +97,7 @@ final class ColorStills
             return '';
         }
         $isolated = self::isolatePrimaryDevice($binary);
-        // Only accept a successful single-device crop — never paste the whole frame.
+        // Only accept a successful single-device crop - never paste the whole frame.
         if ($isolated === null) {
             return '';
         }
@@ -197,7 +197,7 @@ final class ColorStills
             imagedestroy($src);
             return [];
         }
-        // Spec-sheet composites (front+back+edges) are near-square with only 1–2 phones.
+        // Spec-sheet composites (front+back+edges) are near-square with only 1-2 phones.
         if ($n >= 3 && $aspect < 0.95) {
             imagedestroy($src);
             return [];

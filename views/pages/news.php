@@ -11,7 +11,7 @@ $total = (int) ($result['total'] ?? count($articles));
     <div class="shell">
       <span class="section-kicker lime">Everyday tech</span>
       <h1>News<mark>.</mark></h1>
-      <p>Fresh headlines across phones, tablets, wearables, and the wider industry — updated throughout the day.</p>
+      <p>Fresh headlines across phones, tablets, wearables, and the wider industry - updated throughout the day.</p>
       <div class="category-meta">
         <span><?= e(number_format($total)) ?> stories</span>
         <span>Auto-refreshed</span>

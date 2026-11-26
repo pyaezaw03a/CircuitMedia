@@ -16,7 +16,7 @@ return [
         'name' => 'Circuit Media',
         'shortName' => 'CM',
         'tagline' => 'Real Context. Smarter Tech Choices.',
-        'description' => 'Smartphone, tech review and community — clear specs, honest reviews, and explainable comparisons for phones, tablets, and watches.',
+        'description' => 'Smartphone, tech review and community - clear specs, honest reviews, and explainable comparisons for phones, tablets, and watches.',
         'logo' => 'assets/img/circuit-media-mark.png',
         'brandArt' => 'assets/img/circuit-media-mark.png',
         'accent' => '#FF7A3D',

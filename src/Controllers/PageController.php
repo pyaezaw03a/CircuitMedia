@@ -23,8 +23,8 @@ final class PageController
         $popular = $featured['popular'] ?? [];
         $latest = $featured['latest'] ?? [];
         view('pages/home', [
-            'title' => 'Circuit Media — Real context for smarter tech choices',
-            'description' => 'Circuit Media — smartphone, tablet, and watch reviews with clear specs, honest scores, and explainable comparisons.',
+            'title' => 'Circuit Media - Real context for smarter tech choices',
+            'description' => 'Circuit Media - smartphone, tablet, and watch reviews with clear specs, honest scores, and explainable comparisons.',
             'popular' => $popular,
             'latest' => $latest,
             'totalDevices' => $featured['totalDevices'] ?? count(Catalog::allDevices()),
@@ -180,10 +180,10 @@ final class PageController
         ]);
         $live = LiveCatalog::liveBrands();
         $title = match ($category) {
-            'phone' => 'Phones — Circuit Media',
-            'tablet' => 'Tablets — Circuit Media',
-            'watch' => 'Watches — Circuit Media',
-            default => 'Devices — phones, tablets & watches | Circuit Media',
+            'phone' => 'Phones - Circuit Media',
+            'tablet' => 'Tablets - Circuit Media',
+            'watch' => 'Watches - Circuit Media',
+            default => 'Devices - phones, tablets & watches | Circuit Media',
         };
         view('pages/category', [
             'title' => $title,
@@ -282,7 +282,7 @@ final class PageController
                 (string) ($device['model'] ?? ''),
                 trim(($device['brand'] ?? '') . ' ' . ($device['model'] ?? '')),
                 (string) ($device['slug'] ?? $device['sourceSlug'] ?? '')
-            )) . ' — Circuit Media',
+            )) . ' - Circuit Media',
             'description' => $device['summary'] ?? '',
             'device' => $device,
             'review' => $review,
@@ -415,7 +415,7 @@ final class PageController
         }
 
         view('pages/search', [
-            'title' => 'Search — Circuit Media',
+            'title' => 'Search - Circuit Media',
             'q' => $q,
             'category' => $category,
             'brand' => $brand,
@@ -511,7 +511,7 @@ final class PageController
         $page = max(1, (int) ($_GET['page'] ?? 1));
         $result = News::listArticles($page, 24);
         view('pages/news', [
-            'title' => 'Tech News — Circuit Media',
+            'title' => 'Tech News - Circuit Media',
             'description' => 'Everyday tech headlines for phones, tablets, wearables, and the wider industry.',
             'result' => $result,
         ]);
@@ -526,7 +526,7 @@ final class PageController
             return;
         }
         view('pages/news-detail', [
-            'title' => ((string) ($article['title'] ?? 'Story')) . ' — Circuit Media',
+            'title' => ((string) ($article['title'] ?? 'Story')) . ' - Circuit Media',
             'description' => (string) ($article['excerpt'] ?? ''),
             'article' => $article,
         ]);
@@ -537,7 +537,7 @@ final class PageController
         $devices = array_slice(Catalog::allDevices(), 0, 24);
         $reviews = array_map(static fn ($d) => Reviews::labReview($d), $devices);
         view('pages/reviews', [
-            'title' => 'Reviews — Circuit Media',
+            'title' => 'Reviews - Circuit Media',
             'reviews' => $reviews,
         ]);
     }
@@ -560,7 +560,7 @@ final class PageController
     public static function admin(): void
     {
         view('pages/admin', [
-            'title' => 'Admin — Circuit Media',
+            'title' => 'Admin - Circuit Media',
         ]);
     }
 
@@ -575,7 +575,7 @@ final class PageController
         $page = $pages[$slug];
         $title = (string) ($page['title'] ?? 'Info');
         view('pages/info', [
-            'title' => $title . ' — Circuit Media',
+            'title' => $title . ' - Circuit Media',
             'heading' => (string) ($page['heading'] ?? $title),
             'kicker' => (string) ($page['kicker'] ?? ''),
             'sections' => is_array($page['sections'] ?? null) ? $page['sections'] : [],

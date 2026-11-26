@@ -256,7 +256,7 @@ final class PhotoClean
 
     /**
      * Coarse finish family for the hero still: orange, blue, green, red, purple,
-     * pink, yellow, silver, black, white — used to align color swatches with the photo.
+     * pink, yellow, silver, black, white - used to align color swatches with the photo.
      */
     public static function dominantFamily(string $url): ?string
     {
@@ -399,7 +399,7 @@ final class PhotoClean
     /**
      * Serve the photo untouched (no clone-stamp scrubbing).
      *
-     * Scrub passes were removed: they produced glitches — black blocks over
+     * Scrub passes were removed: they produced glitches - black blocks over
      * SAMSUNG logos on flip-phone hinges and dark blotches near camera modules.
      * A faint source watermark beats a corrupted photo.
      */

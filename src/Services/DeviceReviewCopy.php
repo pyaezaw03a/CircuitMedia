@@ -133,7 +133,7 @@ final class DeviceReviewCopy
         ];
 
         $prompt = <<<PROMPT
-You are a senior gadget reviewer writing for Circuit Media. Write like a person who lived with this device for a week — opinionated, specific, a little conversational. Never dump specs.
+You are a senior gadget reviewer writing for Circuit Media. Write like a person who lived with this device for a week - opinionated, specific, a little conversational. Never dump specs.
 
 Return JSON only:
 {
@@ -280,22 +280,22 @@ PROMPT;
         return match ($tier) {
             'flagship' => [
                 "I'd buy {$the} if I wanted one {$noun} that doesn't make me compromise, and I was ready to pay for that privilege.",
-                "{$the} is the 'just get the good one' pick — the {$noun} I'd hand someone who hates shopping and wants the top of the range.",
+                "{$the} is the 'just get the good one' pick - the {$noun} I'd hand someone who hates shopping and wants the top of the range.",
                 "If you want the no-apology {$noun} this year, {$the} is the one I'd actually keep after the honeymoon week.",
             ],
             'upper' => [
                 "{$the} is the {$noun} I'd recommend when you want flagship habits without writing a flagship cheque.",
-                "I'd look at {$the} if I wanted something fast, current, and a little extra — without going full Ultra.",
+                "I'd look at {$the} if I wanted something fast, current, and a little extra - without going full Ultra.",
                 "This is the sweet-spot {$noun}: enough power that you stop thinking about it, priced like you still might.",
             ],
             'mid' => [
-                "I'd buy {$the} for everyday life — messages, maps, photos, a bit of video — without pretending it's a flagship.",
+                "I'd buy {$the} for everyday life - messages, maps, photos, a bit of video - without pretending it's a flagship.",
                 "{$the} is the honest mid-ranger: good enough that most people will never miss the expensive stuff.",
                 "If you want a {$noun} that just works and doesn't demand attention, this is the lane I'd shop in.",
             ],
             default => [
                 "I'd buy {$the} if I needed a {$noun} that does the basics well and I wanted to keep the budget sane.",
-                "This is the {$noun} I'd give someone who mostly chats, scrolls, and takes the odd photo — no theatre required.",
+                "This is the {$noun} I'd give someone who mostly chats, scrolls, and takes the odd photo - no theatre required.",
                 "{$the} isn't trying to impress a spec sheet. It's trying to be the {$noun} you forget is a compromise.",
             ],
         };
@@ -330,7 +330,7 @@ PROMPT;
                 $lines[] = 'The stylus is the difference between a big phone and something I would sketch or mark up on.';
             }
             if ($oled && $hz >= 120) {
-                $lines[] = 'That screen is the whole argument — once you scroll on it, going back to a dull panel feels cheap.';
+                $lines[] = 'That screen is the whole argument - once you scroll on it, going back to a dull panel feels cheap.';
             }
             return $lines !== [] ? $lines : ['Day to day it should feel like a canvas, not a spec list with a battery.'];
         }
@@ -341,12 +341,12 @@ PROMPT;
             $lines[] = 'The OLED is the bit you notice at night: blacks that actually go black, not grey rectangles.';
         }
         if ($mah >= 5500) {
-            $lines[] = "I'd expect to make it to bed without hunting for a charger — that's the real luxury, not a benchmark screenshot.";
+            $lines[] = "I'd expect to make it to bed without hunting for a charger - that's the real luxury, not a benchmark screenshot.";
         } elseif ($charge >= 80) {
             $lines[] = 'Even if the battery is merely fine, fast charging forgives a lot of sins at lunchtime.';
         }
         if (!empty($features['hasPeriscope']) || (($features['mainCameraMp'] ?? 0) >= 50 && !empty($features['hasOis']))) {
-            $lines[] = "I'd take this out when the photo actually matters — not just for the 'good enough' group chat snap.";
+            $lines[] = "I'd take this out when the photo actually matters - not just for the 'good enough' group chat snap.";
         }
         if ($grams >= 225 || $inches >= 6.7) {
             $lines[] = "It's a two-hand phone. Pockets and one-thumb typing are the tax you pay for that screen.";
@@ -354,7 +354,7 @@ PROMPT;
             $lines[] = "I'd actually use this one-handed on a commute, which is rarer than brands admit.";
         }
         if ($lines === []) {
-            $lines[] = "Living with it, I care about whether it stays out of the way — battery, heat, and a screen that doesn't fight you.";
+            $lines[] = "Living with it, I care about whether it stays out of the way - battery, heat, and a screen that doesn't fight you.";
         }
         return $lines;
     }
@@ -369,14 +369,14 @@ PROMPT;
         $inches = (float) ($features['displayInches'] ?? 0);
         if ($category === 'watch') {
             return [
-                "Skip it if you want a fashion object more than a tool — or if you refuse to charge anything overnight.",
+                "Skip it if you want a fashion object more than a tool - or if you refuse to charge anything overnight.",
                 "I'd skip this if I only wanted notifications and a cheap band would do.",
             ];
         }
         if ($tier === 'flagship') {
             $size = ($grams >= 220 || $inches >= 6.7)
                 ? "I'd skip it if I wanted something light, small, or 'just a phone'."
-                : "I'd skip it if a mid-ranger already does your day — this is for people who will use the extra.";
+                : "I'd skip it if a mid-ranger already does your day - this is for people who will use the extra.";
             return [
                 $size,
                 "Don't buy this to win an argument about specs. Buy it if you'll actually use the camera, the screen, and the speed.",
@@ -384,12 +384,12 @@ PROMPT;
         }
         if ($tier === 'budget') {
             return [
-                "Skip it if you game hard or shoot in low light for a living — you'll feel the ceiling.",
+                "Skip it if you game hard or shoot in low light for a living - you'll feel the ceiling.",
                 "I'd look elsewhere if you need this to feel expensive in the hand; the money went into the useful bits.",
             ];
         }
         return [
-            "I'd skip it if you need the last word in cameras or gaming — that's still the flagship's job.",
+            "I'd skip it if you need the last word in cameras or gaming - that's still the flagship's job.",
             "If you already love your current phone, this is an upgrade for comfort, not a personality transplant.",
         ];
     }
@@ -409,9 +409,9 @@ PROMPT;
 
         if ($chip >= 88) {
             $out[] = self::pick([
-                "It doesn't flinch when I jump between camera, maps, and a game — that's the flagship tell.",
+                "It doesn't flinch when I jump between camera, maps, and a game - that's the flagship tell.",
                 'Apps stay in memory. I stop reopening things, which is how a phone should feel.',
-                'Heavy days — camera roll, Chrome tabs, a game — still feel composed rather than sweaty.',
+                'Heavy days - camera roll, Chrome tabs, a game - still feel composed rather than sweaty.',
             ], $seed . '|perf');
         } elseif ($chip >= 70) {
             $out[] = 'Day-to-day speed is sorted. I would not think about the processor unless I went looking for it.';
@@ -422,7 +422,7 @@ PROMPT;
         if (!empty($features['isOled']) && $hz >= 120) {
             $out[] = self::pick([
                 'Scrolling and games feel expensive in a way you notice after you go back to 60Hz.',
-                'The screen is the first thing I would miss on a cheaper phone — motion and contrast, not a spec row.',
+                'The screen is the first thing I would miss on a cheaper phone - motion and contrast, not a spec row.',
             ], $seed . '|scr');
         } elseif (!empty($features['isOled'])) {
             $out[] = 'OLED contrast makes night scrolling kinder. Once you have it, IPS looks washed.';
@@ -433,7 +433,7 @@ PROMPT;
         } elseif (!empty($features['hasTelephoto'])) {
             $out[] = 'A proper telephoto means portraits and distant details without walking into traffic.';
         } elseif ($mp >= 50 && !empty($features['hasOis'])) {
-            $out[] = 'The main camera is the one I would trust in mixed light — stabilized, not just megapixel theatre.';
+            $out[] = 'The main camera is the one I would trust in mixed light - stabilized, not just megapixel theatre.';
         } elseif ($mp >= 48) {
             $out[] = 'Photos for the group chat are easy. I would not pretend it replaces a flagship in a dark restaurant.';
         }
@@ -447,7 +447,7 @@ PROMPT;
         }
 
         if (!empty($features['waterResistant'])) {
-            $out[] = 'Rain, a wet counter, a clumsy sink — I would not panic. That peace of mind is worth more than the IP badge.';
+            $out[] = 'Rain, a wet counter, a clumsy sink - I would not panic. That peace of mind is worth more than the IP badge.';
         }
         if (!empty($features['stylusSupport']) && $category !== 'watch') {
             $out[] = 'The stylus is why I would pick this over a sibling: notes, markup, the odd sketch, without a separate gadget.';
@@ -466,7 +466,7 @@ PROMPT;
         }
 
         if ($out === []) {
-            $out[] = 'It does the unglamorous stuff — calls, maps, battery — without making a speech about it.';
+            $out[] = 'It does the unglamorous stuff - calls, maps, battery - without making a speech about it.';
         }
         return array_values(array_unique($out));
     }

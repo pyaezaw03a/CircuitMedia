@@ -74,12 +74,12 @@ $websiteJson = [
   <meta name="author" content="Circuit Media" />
   <link rel="canonical" href="<?= e($canonical) ?>" />
 
-  <link rel="icon" href="<?= e(url('/favicon.ico')) ?>?v=20261126y" sizes="any" />
-  <link rel="icon" type="image/png" sizes="192x192" href="<?= e(url('/icon-192.png')) ?>?v=20261126y" />
-  <link rel="icon" type="image/png" sizes="512x512" href="<?= e(url('/icon-512.png')) ?>?v=20261126y" />
-  <link rel="apple-touch-icon" sizes="180x180" href="<?= e(url('/apple-touch-icon.png')) ?>?v=20261126y" />
+  <link rel="icon" href="<?= e(url('/favicon.ico')) ?>?v=20261126ab" sizes="any" />
+  <link rel="icon" type="image/png" sizes="192x192" href="<?= e(url('/icon-192.png')) ?>?v=20261126ab" />
+  <link rel="icon" type="image/png" sizes="512x512" href="<?= e(url('/icon-512.png')) ?>?v=20261126ab" />
+  <link rel="apple-touch-icon" sizes="180x180" href="<?= e(url('/apple-touch-icon.png')) ?>?v=20261126ab" />
   <link rel="manifest" href="<?= e(url('/manifest.webmanifest')) ?>" />
-  <meta name="msapplication-TileImage" content="<?= e(url('/icon-512.png')) ?>?v=20261126y" />
+  <meta name="msapplication-TileImage" content="<?= e(url('/icon-512.png')) ?>?v=20261126ab" />
   <meta name="msapplication-TileColor" content="#050505" />
 
   <meta property="og:type" content="website" />
@@ -101,7 +101,7 @@ $websiteJson = [
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="dns-prefetch" href="https://fonts.googleapis.com" />
-  <link rel="preload" href="<?= e(asset('assets/css/app.css')) ?>?v=20261126y" as="style" />
+  <link rel="preload" href="<?= e(asset('assets/css/app.css')) ?>?v=20261126ab" as="style" />
   <link
     rel="stylesheet"
     href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
@@ -147,14 +147,14 @@ $websiteJson = [
           window.matchMedia("(display-mode: minimal-ui)").matches ||
           window.matchMedia("(display-mode: window-controls-overlay)").matches ||
           window.navigator.standalone === true;
-        // Only mark standalone from the real display mode — never from a stale
+        // Only mark standalone from the real display mode - never from a stale
         // localStorage flag (that was hiding Install on desktop with no fallback).
         if (installed) {
           root.classList.add("cm-pwa-installed");
           root.classList.add("cm-pwa-standalone");
         }
 
-        // Installed app chrome: match page surface — never brand orange.
+        // Installed app chrome: match page surface - never brand orange.
         var color = dark ? "#07070E" : "#F4F3FF";
         var metas = document.querySelectorAll('meta[name="theme-color"]');
         if (metas.length) {
@@ -185,7 +185,7 @@ $websiteJson = [
       }
     })();
   </script>
-  <link rel="stylesheet" href="<?= e(asset('assets/css/app.css')) ?>?v=20261126y" />
+  <link rel="stylesheet" href="<?= e(asset('assets/css/app.css')) ?>?v=20261126ab" />
 </head>
 <body>
   <div class="site-frame">
@@ -195,7 +195,7 @@ $websiteJson = [
   </div>
   <div class="pwa-install-banner" data-pwa-banner hidden>
     <div class="pwa-install-banner-inner">
-      <img src="<?= e(asset('assets/img/circuit-media-mark.png')) ?>?v=20261126y" alt="" width="44" height="44" />
+      <img src="<?= e(asset('assets/img/circuit-media-mark.png')) ?>?v=20261126ab" alt="" width="44" height="44" />
       <div>
         <strong>Install Circuit Media</strong>
         <span>Add the app to your home screen for faster access.</span>
@@ -215,6 +215,6 @@ $websiteJson = [
       <button type="button" class="primary-button" data-pwa-ios-close>Got it</button>
     </div>
   </div>
-  <script src="<?= e(asset('assets/js/app.js')) ?>?v=20261126x" defer></script>
+  <script src="<?= e(asset('assets/js/app.js')) ?>?v=20261126ab" defer></script>
 </body>
 </html>

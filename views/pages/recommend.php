@@ -21,7 +21,7 @@ if (!in_array($initialCategory, ['all', 'phone', 'tablet', 'watch'], true)) {
       <h1>Your use case.<br /><mark>Our shortlist.</mark></h1>
       <p>
         Answer three questions and get ranked recommendations scored from live specifications across
-        <?= e(number_format($totalDevices)) ?> live devices — with the exact evidence and weights behind every pick.
+        <?= e(number_format($totalDevices)) ?> live devices - with the exact evidence and weights behind every pick.
         Deep scoring currently analyzes <?= e(number_format($cachedDevices)) ?> fully cached records and expands as you browse.
       </p>
     </div>
@@ -100,7 +100,7 @@ if (!in_array($initialCategory, ['all', 'phone', 'tablet', 'watch'], true)) {
             </div>
 
             <?php if ($brands !== []): ?>
-              <h3>Preferred brands <small>(optional — empty means all)</small></h3>
+              <h3>Preferred brands <small>(optional - empty means all)</small></h3>
               <div class="chip-row wrap brand-chip-row">
                 <?php foreach ($brands as $brand): ?>
                   <label class="chip">

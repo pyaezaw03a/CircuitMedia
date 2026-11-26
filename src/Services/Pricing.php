@@ -469,7 +469,7 @@ final class Pricing
                 . '<p class="price-ceir-note">Live FX + ~12% CEIR tax stack. Penalties may apply.'
                 . ' <a href="' . htmlspecialchars(self::ceirUrl(), ENT_QUOTES, 'UTF-8') . '" target="_blank" rel="noopener">ceir.gov.mm</a></p>'
                 . '</div>';
-            // Short card label — full CEIR unpaid/paid lives in html / device pages.
+            // Short card label - full CEIR unpaid/paid lives in html / device pages.
             $card = $unpaidLabel;
 
             return [
@@ -621,7 +621,7 @@ final class Pricing
         if ($rates === [] || count($rates) < 5) {
             return null;
         }
-        // Official CBM/ER-API MMK (~2,100) is not a street rate — force a refresh.
+        // Official CBM/ER-API MMK (~2,100) is not a street rate - force a refresh.
         $mmk = $rates['MMK'] ?? 0.0;
         if ($mmk <= 0 || self::isOfficialMmk($mmk)) {
             return null;

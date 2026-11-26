@@ -216,7 +216,7 @@ final class ApiController
             $ids = array_filter(array_map('trim', explode(',', $ids)));
         }
         if (!is_array($ids) || count($ids) < 2 || count($ids) > 4) {
-            JsonResponse::error('Provide 2–4 device ids', 400);
+            JsonResponse::error('Provide 2-4 device ids', 400);
             return;
         }
         $priorities = is_array($body['priorities'] ?? null) ? $body['priorities'] : [];
@@ -290,7 +290,7 @@ final class ApiController
         $title = sanitize_text($body['title'] ?? null, 100);
         $text = sanitize_text($body['body'] ?? null, 2000);
         if (!$device || $rating < 1 || $rating > 5 || strlen($title) < 3 || strlen($text) < 20) {
-            JsonResponse::error('A valid device, 1–5 rating, title and review body are required', 400);
+            JsonResponse::error('A valid device, 1-5 rating, title and review body are required', 400);
             return;
         }
         $id = cuid();
@@ -299,7 +299,7 @@ final class ApiController
             $pdo->prepare('INSERT INTO user_reviews (id, device_id, rating, title, body, status) VALUES (?,?,?,?,?,?)')
                 ->execute([$id, $device['id'], $rating, $title, $text, 'PENDING']);
         } catch (\Throwable) {
-            // DB optional for demo — still acknowledge
+            // DB optional for demo - still acknowledge
         }
         JsonResponse::send([
             'id' => $id,

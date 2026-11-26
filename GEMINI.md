@@ -1,11 +1,11 @@
-# Circuit Media — Antigravity project prompt
+# Circuit Media - Antigravity project prompt
 
 You are working in **Circuit Media**, a PHP 8.2 + MySQL rewrite of a Next.js device-review site. The live product is this PHP tree. `_reference_next/` is **read-only reference** (original Next.js). Do not port React/App Router patterns into PHP.
 
 **Brand:** Circuit Media (never “GSMArena” in user-facing copy except as a source attribution). Tagline: “Real Context. Smarter Tech Choices.” Accent: `#FF7A3D`.
 
 **Local URL:** `http://localhost/Circut_Media_Review_Website_php/`  
-Folder name is misspelled `Circut_…` — keep `base_path` / `RewriteBase` in sync with that path.
+Folder name is misspelled `Circut_…` - keep `base_path` / `RewriteBase` in sync with that path.
 
 ## Mission
 
@@ -45,12 +45,12 @@ Help people choose phones, tablets, and watches with live specs, honest scores, 
 ## Non-negotiable rules
 
 1. **PHP 8.2**, `declare(strict_types=1);`, `final class`, static service methods, PSR-4 `App\`.
-2. Escape all output with `e()`. Build links with `url()` / `asset()` / `absolute_url()` — never hardcode `/Circut_Media_Review_Website_php`.
+2. Escape all output with `e()`. Build links with `url()` / `asset()` / `absolute_url()` - never hardcode `/Circut_Media_Review_Website_php`.
 3. Prefer **live catalog** for browse/search/detail. Use local JSON/MySQL for scoring, recommend, offline fallback. `LiveCatalog::resolveLiveDevice()` may persist new GSM devices via `Catalog::upsertSeed()`.
 4. **Never show raw slugs** as titles (`apple-iphone-18-pro-max-14716`). Use `device_display_title()` / `compare_device_label()`.
 5. User-facing copy says **Circuit Media**. GSMArena is a data source only (`device_source_attribution()`).
 6. Do not invent device photos. GSMArena images go through `device_photo_url()` → `/media/photo/{hash}`. Cards use `device_card_photo_url()` (single device). Heroes prefer lineup via `device_hero_photo_url()`. Missing photo → `device_showcase_asset($category)`.
-7. Do not invent colors. Official finishes from specs + `data/color-overrides.json`. Swatches from `color_swatch_hex()` — never hash a label into a random hue.
+7. Do not invent colors. Official finishes from specs + `data/color-overrides.json`. Swatches from `color_swatch_hex()` - never hash a label into a random hue.
 8. Prices are **estimates**. Catalog USD + FX + optional Myanmar CEIR Paid/Unpaid (`ceir_mm_tax_factor`). Apple uses `AppleOfficialPrices` when available. Regions: US, MM, GB, EU, IN, SG, TH, MY, ID, PH, VN, JP, KR, CN, AU, CA, AE, SA, DE, FR, BD. Cookies: `cm_region`, `cm_region_mode`, `cm_geo_hint`.
 9. AI (`DeviceReviewCopy`, `AiClient`) may only use supplied verified facts. Reject claims that cite unknown source IDs. Compare tables must call `DeviceReviewCopy::applyTo($device, false)` so Gemini is not hit during table render. Disclose AI via `review_api_badge()`.
 10. Secrets stay in `config/env.php`. Never commit keys. Admin routes need `Authorization: Bearer admin_api_token`.
@@ -106,4 +106,4 @@ Without MySQL the app still runs from JSON. Do not add Composer, Node, or a buil
 - Read existing services before adding files. Match naming, types, and helper usage.
 - Smallest change that solves the request. No drive-by refactors, no new markdown docs unless asked.
 - If a task needs both a UI fix and an exploit/PoC, implement the fix only.
-- When stuck, inspect the PHP service that owns the data — not `_reference_next/`.
+- When stuck, inspect the PHP service that owns the data - not `_reference_next/`.

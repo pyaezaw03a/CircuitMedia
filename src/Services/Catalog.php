@@ -156,7 +156,7 @@ final class Catalog
             'verification' => 'unverified',
             'score' => max(5.0, min(9.5, round(5.0 + (max(1, min(100, $popularity)) / 100) * 4.5, 1))),
             'popularity' => $popularity,
-            'summary' => "{$brand} {$model} — open for full specifications and photos.",
+            'summary' => "{$brand} {$model} - open for full specifications and photos.",
             'bestFor' => [],
             'pros' => [],
             'cons' => [],
@@ -564,7 +564,7 @@ final class Catalog
                 }
                 $devices[] = $device;
             }
-            // Incomplete seed (e.g. VARCHAR(32) id truncations) — use full JSON catalog.
+            // Incomplete seed (e.g. VARCHAR(32) id truncations) - use full JSON catalog.
             if ($devices === [] || count($devices) < 100) {
                 self::$featureMap = [];
                 return null;

@@ -368,7 +368,7 @@ final class AppleOfficialPrices
      */
     public static function seedFallback(): array
     {
-        // Known current US Apple Store starting prices — other regions filled by refresh scrape only.
+        // Known current US Apple Store starting prices - other regions filled by refresh scrape only.
         $usd = [
             'iphone-16' => 799,
             'iphone-16-plus' => 899,

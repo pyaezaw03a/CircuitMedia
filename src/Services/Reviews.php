@@ -118,7 +118,7 @@ final class Reviews
         $name = trim((string) ($device['brand'] ?? '') . ' ' . (string) ($device['model'] ?? ''));
         $score = number_format((float) ($device['score'] ?? 0), 1);
         return "I'd keep the {$name} if {$strength} is what I actually use"
-            . ($tradeoff !== '' ? " — and I'd live with this: {$tradeoff}" : '')
+            . ($tradeoff !== '' ? " - and I'd live with this: {$tradeoff}" : '')
             . ". Spec score {$score}/10, but the week-to-week feel matters more.";
     }
 

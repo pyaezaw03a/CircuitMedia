@@ -6,7 +6,7 @@ Full PHP 8.2 rewrite of Circuit Media for **XAMPP** and classic shared hosting (
 
 - PHP 8.2+ (XAMPP includes 8.2.4)
 - Apache with `mod_rewrite`
-- MySQL / MariaDB (optional at first run — app falls back to `data/devices.json`)
+- MySQL / MariaDB (optional at first run - app falls back to `data/devices.json`)
 
 ## Local setup (XAMPP)
 
@@ -74,5 +74,5 @@ _reference_next/   Original Next.js tree (reference only)
 
 - Without MySQL, catalog/search/recommend still work from `data/devices.json`.
 - Live browse prefers the specs API; local catalog is the offline / scoring fallback.
-- Do not commit real API keys — keep them in `config/env.php` (gitignored).
+- Do not commit real API keys - keep them in `config/env.php` (gitignored).
 # CircuitMedia
