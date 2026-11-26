@@ -1,0 +1,1418 @@
+{
+    "updatedAt": "2026-08-01T19:32:04+00:00",
+    "devices": [
+        {
+            "slug": "xiaomi_redmi_k100_pro_5g-14715",
+            "brand": "Xiaomi",
+            "name": "Xiaomi Redmi K100 Pro",
+            "category": "phone",
+            "imageUrl": "https://fdn2.gsmarena.com/vv/pics/xiaomi/xiaomi-redmi-k100-pro-11.jpg",
+            "thumbUrl": "https://fdn2.gsmarena.com/vv/pics/xiaomi/xiaomi-redmi-k100-pro-11.jpg",
+            "deviceImages": [
+                {
+                    "color": "Default",
+                    "url": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-k100-pro-1.jpg"
+                },
+                {
+                    "color": "Default",
+                    "url": "https://fdn2.gsmarena.com/vv/pics/xiaomi/xiaomi-redmi-k100-pro-11.jpg"
+                }
+            ],
+            "reviewUrl": null,
+            "releaseDate": "Not announced yet",
+            "dimensions": "",
+            "os": "Android 16, HyperOS 3",
+            "storage": "256GB/512GB/1TB storage, no card slot",
+            "specifications": {
+                "Network": {
+                    "Technology": "<a href=\"#\" class=\"link-network-detail collapse\" data-spec=\"nettech\">GSM / HSPA / LTE / 5G</a>",
+                    "2G bands": "GSM 850 / 900 / 1800 / 1900",
+                    "3G bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+                    "4G bands": "LTE",
+                    "5G bands": "SA/NSA",
+                    "Speed": "HSPA, LTE, 5G"
+                },
+                "Launch": {
+                    "Announced": "Not announced yet",
+                    "Status": "Rumored"
+                },
+                "Body": {
+                    "Dimensions": "-",
+                    "Weight": "-",
+                    "Build": "Glass front (Dragon Crystal Glass), aluminum frame, glass-fiber reinforced plastic back",
+                    "SIM": "Nano-SIM + Nano-SIM",
+                    "Features": "IP68/IP69 dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min)"
+                },
+                "Display": {
+                    "Type": "AMOLED, 68B colors, 2560Hz PWM, 185Hz, Dolby Vision, HDR Vivid, HDR10+",
+                    "Size": "6.9 inches, 116.6 cm<sup>2</sup>",
+                    "Resolution": "1200 x 2608 pixels, 19.5:9 ratio (~416 ppi density)",
+                    "Protection": "Xiaomi Dragon Crystal Glass"
+                },
+                "Platform": {
+                    "OS": "Android 16, HyperOS 3",
+                    "Chipset": "Qualcomm SM8850-AC Snapdragon 8 Elite Gen 5 (3 nm)",
+                    "CPU": "Octa-core (2x4.6 GHz Oryon V3 Phoenix L + 6x3.62 GHz Oryon V3 Phoenix M)",
+                    "GPU": "Adreno 840"
+                },
+                "Memory": {
+                    "Card slot": "No",
+                    "Internal": "256GB 12GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM",
+                    "Features": "UFS 4.1"
+                },
+                "Main Camera": {
+                    "Triple": "200 MP, f/1.9, 23mm (wide), PDAF, OIS\n\n50 MP, f/3.0, 115mm (periscope telephoto), 1/2.76\", 0.64µm, PDAF (30cm - ∞), OIS, 5x optical zoom\n\n50 MP, f/2.4, 18mm, 102˚ (ultrawide), 1/2.88\", 0.61µm",
+                    "Features": "Color spectrum sensor, LED flash, HDR, panorama",
+                    "Video": "8K@30fps, 4K@30/60fps, 1080p@30/60/120/240/960fps, 720p@1920fps, gyro-EIS, HDR10+"
+                },
+                "Selfie camera": {
+                    "Single": "32 MP, f/2.2, 21mm (wide), 1/3.44\", 0.64µm",
+                    "Video": "4K@30fps, 1080p@30/60fps"
+                },
+                "Sound": {
+                    "Loudspeaker": "Yes, with stereo speakers (with Dolby Atmos)",
+                    "3.5mm jack": "No",
+                    "Features": "Tuned by Bose\n\nBose 2.1 stereo sound system with a woofer\n\n24-bit/192kHz Hi-Res &amp; Hi-Res wireless audio"
+                },
+                "Comms": {
+                    "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct",
+                    "Bluetooth": "5.4, A2DP, LE, LHDC 5.0, ASHA, MIHC",
+                    "Positioning": "GPS (L1+L5), BDS (B1I+B1c+B2a), GALILEO (E1+E5a), QZSS (L1+L5), NavIC, GLONASS",
+                    "NFC": "Yes",
+                    "Infrared port": "Yes",
+                    "Radio": "No",
+                    "USB": "USB Type-C 3.2, Display Port, OTG"
+                },
+                "Features": {
+                    "Sensors": "Fingerprint (under display, ultrasonic), accelerometer, proximity, gyro, compass"
+                },
+                "Battery": {
+                    "Type": "Si/C Li-Ion 8500 mAh",
+                    "Charging": "100W wired, PD3.0, QC3+, 100W PPS\n\n50W wireless\n\n22.5W reverse wireless"
+                },
+                "Misc": {
+                    "Colors": "Black, White, Blue"
+                }
+            },
+            "sourceUrl": "https://www.gsmarena.com/xiaomi_redmi_k100_pro_5g-14715.php",
+            "fetchedAt": "2026-08-01"
+        },
+        {
+            "slug": "xiaomi_15-13473",
+            "brand": "Xiaomi",
+            "name": "Xiaomi 15 Pro",
+            "category": "phone",
+            "imageUrl": "https://fdn2.gsmarena.com/vv/pics/xiaomi/xiaomi-15-pro-1.jpg",
+            "thumbUrl": "https://fdn2.gsmarena.com/vv/pics/xiaomi/xiaomi-15-pro-1.jpg",
+            "deviceImages": [
+                {
+                    "color": "Default",
+                    "url": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-15-pro.jpg"
+                },
+                {
+                    "color": "Default",
+                    "url": "https://fdn2.gsmarena.com/vv/pics/xiaomi/xiaomi-15-pro-1.jpg"
+                },
+                {
+                    "color": "Default",
+                    "url": "https://fdn2.gsmarena.com/vv/pics/xiaomi/xiaomi-15-pro-2.jpg"
+                },
+                {
+                    "color": "Default",
+                    "url": "https://fdn2.gsmarena.com/vv/pics/xiaomi/xiaomi-15-pro-3.jpg"
+                },
+                {
+                    "color": "Default",
+                    "url": "https://fdn2.gsmarena.com/vv/pics/xiaomi/xiaomi-15-pro-4.jpg"
+                }
+            ],
+            "reviewUrl": null,
+            "releaseDate": "Released 2024, October 29",
+            "dimensions": "213g or 219g, 8.4mm thickness",
+            "os": "Android 15, HyperOS 2",
+            "storage": "256GB/512GB/1TB storage, no card slot",
+            "specifications": {
+                "Network": {
+                    "Technology": "<a href=\"#\" class=\"link-network-detail collapse\" data-spec=\"nettech\">GSM / HSPA / LTE / 5G</a>",
+                    "2G bands": "GSM 850 / 900 / 1800 / 1900",
+                    "3G bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+                    "4G bands": "1, 2, 3, 4, 5, 7, 8, 12, 17, 18, 19, 20, 26, 28, 34, 38, 39, 40, 41, 42, 48, 66  - China",
+                    "5G bands": "1, 2, 3, 5, 7, 8, 12, 20, 26, 28, 38, 40, 41, 48, 66, 77, 78, 79, 80, 81, 83, 84, 89 SA/NSA - China",
+                    "Speed": "HSPA, LTE, 5G"
+                },
+                "Launch": {
+                    "Announced": "2024, October 29",
+                    "Status": "Available. Released 2024, October 29"
+                },
+                "Body": {
+                    "Dimensions": "161.3 x 75.3 x 8.4 mm or 8.7 mm",
+                    "Weight": "213 g or 219 g (7.51 oz)",
+                    "SIM": "Nano-SIM + Nano-SIM",
+                    "Features": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)"
+                },
+                "Display": {
+                    "Type": "LTPO AMOLED, 68B colors, 120Hz, 1920Hz PWM, Dolby Vision, HDR10+, 3200 nits (peak)",
+                    "Size": "6.73 inches, 108.9 cm<sup>2</sup> (~89.7% screen-to-body ratio)",
+                    "Resolution": "1440 x 3200 pixels, 20:9 ratio (~522 ppi density)",
+                    "Protection": "Shatterproof glass (2024 gen)"
+                },
+                "Platform": {
+                    "OS": "Android 15, HyperOS 2",
+                    "Chipset": "Qualcomm SM8750-AB Snapdragon 8 Elite (3 nm)",
+                    "CPU": "Octa-core (2x4.32 GHz Oryon V2 Phoenix L + 6x3.53 GHz Oryon V2 Phoenix M)",
+                    "GPU": "Adreno 830"
+                },
+                "Memory": {
+                    "Card slot": "No",
+                    "Internal": "256GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM",
+                    "Features": "UFS 4.0"
+                },
+                "Main Camera": {
+                    "Triple": "50 MP, f/1.4, 23mm (wide), 1/1.31\", 1.2µm, dual pixel PDAF, OIS\n\n50 MP, f/2.5, 120mm (periscope telephoto), PDAF (30cm - ∞), OIS, 5x optical zoom\n\n50 MP, f/2.2, 14mm, 115˚ (ultrawide), AF",
+                    "Features": "Laser AF, color spectrum sensor, Leica lens, Dual-LED dual-tone flash, HDR, panorama",
+                    "Video": "8K@24/30fps (HDR), 4K@24/30/60fps (HDR10+, 10-bit Dolby Vision HDR, 10-bit LOG), 1080p@30/60/120/240/960fps, 720p@1920fps, gyro-EIS"
+                },
+                "Selfie camera": {
+                    "Single": "32 MP, f/2.0, 22mm (wide), 0.7µm",
+                    "Features": "HDR, panorama",
+                    "Video": "4K@30/60fps, 1080p@30/60fps, gyro-EIS"
+                },
+                "Sound": {
+                    "Loudspeaker": "Yes, with stereo speakers",
+                    "3.5mm jack": "No",
+                    "Features": "24-bit/192kHz Hi-Res &amp; Hi-Res wireless audio\n\nSnapdragon Sound"
+                },
+                "Comms": {
+                    "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6e/7, dual-band or tri-band, Wi-Fi Direct",
+                    "Bluetooth": "5.4, A2DP, LE, aptX HD, aptX Adaptive, LHDC 5",
+                    "Positioning": "GPS (L1+L5), GLONASS (G1), BDS (B1I+B1c+B2a), GALILEO (E1+E5a), QZSS (L1+L5)",
+                    "NFC": "Yes",
+                    "Infrared port": "Yes",
+                    "Radio": "No",
+                    "USB": "USB Type-C 3.2 Gen2, Display Port, OTG"
+                },
+                "Features": {
+                    "Sensors": "Fingerprint (under display, ultrasonic), accelerometer, proximity, gyro, compass, barometer",
+                    "Features": "Two-way satellite communication"
+                },
+                "Battery": {
+                    "Type": "Si/C Li-Ion 6100 mAh",
+                    "Charging": "90W wired, PD3.0, QC3+\n\n50W wireless\n\n10W reverse wireless"
+                },
+                "Misc": {
+                    "Colors": "Black, White, Silver, Green",
+                    "Models": "24101PNB7C, 2410DPN6CC",
+                    "Price": "About 690 EUR"
+                }
+            },
+            "sourceUrl": "https://www.gsmarena.com/xiaomi_15-13473.php",
+            "fetchedAt": "2026-08-01"
+        },
+        {
+            "slug": "xiaomi_redmi_note_17_pro_max_5g-14845",
+            "brand": "Xiaomi",
+            "name": "Xiaomi Redmi Note 17 Pro Max",
+            "category": "phone",
+            "imageUrl": "https://fdn2.gsmarena.com/vv/pics/xiaomi/xiaomi-redmi-note-17-pro-max-11.jpg",
+            "thumbUrl": "https://fdn2.gsmarena.com/vv/pics/xiaomi/xiaomi-redmi-note-17-pro-max-11.jpg",
+            "deviceImages": [
+                {
+                    "color": "Default",
+                    "url": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-note-17-pro-max-1.jpg"
+                },
+                {
+                    "color": "Default",
+                    "url": "https://fdn2.gsmarena.com/vv/pics/xiaomi/xiaomi-redmi-note-17-pro-max-11.jpg"
+                }
+            ],
+            "reviewUrl": null,
+            "releaseDate": "Not announced yet",
+            "dimensions": "229.5g, 8.6mm thickness",
+            "os": "Android 16, HyperOS 3",
+            "storage": "128GB/256GB/512GB storage, no card slot",
+            "specifications": {
+                "Network": {
+                    "Technology": "<a href=\"#\" class=\"link-network-detail collapse\" data-spec=\"nettech\">GSM / HSPA / LTE / 5G</a>",
+                    "2G bands": "GSM 850 / 900 / 1800 / 1900",
+                    "3G bands": "HSDPA 850 / 900 / 2100",
+                    "4G bands": "LTE",
+                    "5G bands": "SA/NSA",
+                    "Speed": "HSPA, LTE, 5G"
+                },
+                "Launch": {
+                    "Announced": "Not announced yet",
+                    "Status": "Rumored"
+                },
+                "Body": {
+                    "Dimensions": "163.5 x 78.3 x 8.6 mm (6.44 x 3.08 x 0.34 in)",
+                    "Weight": "229.5 g (8.11 oz)",
+                    "SIM": "· Nano-SIM + <a href=\"glossary.php3?term=esim\">eSIM</a>\n · Nano-SIM + Nano-SIM",
+                    "Features": "IP68/IP69K dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min)\n\nManufacturer-rated water-resistance (up to 2m for 24 hours)\n\nDrop resistant up to 2.5m"
+                },
+                "Display": {
+                    "Type": "AMOLED, 68B colors, 120Hz, 3840Hz PWM, HDR10+, Dolby Vision, 1800 nits (HBM), 3500 nits (peak)",
+                    "Size": "6.83 inches, 114.5 cm<sup>2</sup> (~89.5% screen-to-body ratio)",
+                    "Resolution": "1280 x 2772 pixels, 19.5:9 ratio (~447 ppi density)",
+                    "Protection": "Corning Gorilla Glass Victus 2"
+                },
+                "Platform": {
+                    "OS": "Android 16, HyperOS 3",
+                    "Chipset": "Qualcomm SM6850 Snapdragon 6 Gen 5 (4 nm)",
+                    "CPU": "Octa-core (4x2.6 GHz Cortex-A78 &amp; 4x2.0 GHz Cortex-A55)",
+                    "GPU": "Adreno 812"
+                },
+                "Memory": {
+                    "Card slot": "No",
+                    "Internal": "Up to 512GB 12GB RAM",
+                    "Features": "UFS 2.1 - 128GB only\n\nUFS 4.0"
+                },
+                "Main Camera": {
+                    "Dual": "50 MP, f/1.8, 26mm (wide), 1/2.76\", 0.64µm, PDAF, OIS\n\n8 MP, f/2.2, 15mm, 120˚ (ultrawide), 1/4.0\", 1.12µm",
+                    "Features": "LED flash, HDR, panorama",
+                    "Video": "4K@30fps, 1080p@30/60/120fps, gyro-EIS, OIS"
+                },
+                "Selfie camera": {
+                    "Single": "32 MP, (wide)",
+                    "Features": "HDR, panorama",
+                    "Video": "Yes"
+                },
+                "Sound": {
+                    "Loudspeaker": "Yes, with stereo speakers (with Dolby Atmos)",
+                    "3.5mm jack": "No",
+                    "Features": "24-bit/192kHz Hi-Res &amp; Hi-Res wireless audio"
+                },
+                "Comms": {
+                    "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band, Wi-Fi Direct",
+                    "Bluetooth": "5.4, A2DP, LE",
+                    "Positioning": "GPS, GALILEO, GLONASS, QZSS, BDS",
+                    "NFC": "Yes (market/region dependent)",
+                    "Infrared port": "Yes",
+                    "Radio": "No",
+                    "USB": "USB Type-C 2.0, OTG"
+                },
+                "Features": {
+                    "Sensors": "Fingerprint (under display, optical), accelerometer, gyro, compass, proximity"
+                },
+                "Battery": {
+                    "Type": "Si/C Li-Ion 9210 mAh",
+                    "Charging": "100W wired, PD3.0\n\n22.5W reverse wired"
+                },
+                "Misc": {
+                    "Colors": "Black, Purple, Cloud Blush, Green",
+                    "Models": "2609FRA74G"
+                }
+            },
+            "sourceUrl": "https://www.gsmarena.com/xiaomi_redmi_note_17_pro_max_5g-14845.php",
+            "fetchedAt": "2026-08-01"
+        },
+        {
+            "slug": "xiaomi_redmi_note_17_pro_max-14845",
+            "brand": "Xiaomi",
+            "name": "Xiaomi Redmi Note 17 Pro Max",
+            "category": "phone",
+            "imageUrl": "https://fdn2.gsmarena.com/vv/pics/xiaomi/xiaomi-redmi-note-17-pro-max-11.jpg",
+            "thumbUrl": "https://fdn2.gsmarena.com/vv/pics/xiaomi/xiaomi-redmi-note-17-pro-max-11.jpg",
+            "deviceImages": [
+                {
+                    "color": "Default",
+                    "url": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-note-17-pro-max-1.jpg"
+                },
+                {
+                    "color": "Default",
+                    "url": "https://fdn2.gsmarena.com/vv/pics/xiaomi/xiaomi-redmi-note-17-pro-max-11.jpg"
+                }
+            ],
+            "reviewUrl": null,
+            "releaseDate": "Not announced yet",
+            "dimensions": "229.5g, 8.6mm thickness",
+            "os": "Android 16, HyperOS 3",
+            "storage": "128GB/256GB/512GB storage, no card slot",
+            "specifications": {
+                "Network": {
+                    "Technology": "<a href=\"#\" class=\"link-network-detail collapse\" data-spec=\"nettech\">GSM / HSPA / LTE / 5G</a>",
+                    "2G bands": "GSM 850 / 900 / 1800 / 1900",
+                    "3G bands": "HSDPA 850 / 900 / 2100",
+                    "4G bands": "LTE",
+                    "5G bands": "SA/NSA",
+                    "Speed": "HSPA, LTE, 5G"
+                },
+                "Launch": {
+                    "Announced": "Not announced yet",
+                    "Status": "Rumored"
+                },
+                "Body": {
+                    "Dimensions": "163.5 x 78.3 x 8.6 mm (6.44 x 3.08 x 0.34 in)",
+                    "Weight": "229.5 g (8.11 oz)",
+                    "SIM": "· Nano-SIM + <a href=\"glossary.php3?term=esim\">eSIM</a>\n · Nano-SIM + Nano-SIM",
+                    "Features": "IP68/IP69K dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min)\n\nManufacturer-rated water-resistance (up to 2m for 24 hours)\n\nDrop resistant up to 2.5m"
+                },
+                "Display": {
+                    "Type": "AMOLED, 68B colors, 120Hz, 3840Hz PWM, HDR10+, Dolby Vision, 1800 nits (HBM), 3500 nits (peak)",
+                    "Size": "6.83 inches, 114.5 cm<sup>2</sup> (~89.5% screen-to-body ratio)",
+                    "Resolution": "1280 x 2772 pixels, 19.5:9 ratio (~447 ppi density)",
+                    "Protection": "Corning Gorilla Glass Victus 2"
+                },
+                "Platform": {
+                    "OS": "Android 16, HyperOS 3",
+                    "Chipset": "Qualcomm SM6850 Snapdragon 6 Gen 5 (4 nm)",
+                    "CPU": "Octa-core (4x2.6 GHz Cortex-A78 &amp; 4x2.0 GHz Cortex-A55)",
+                    "GPU": "Adreno 812"
+                },
+                "Memory": {
+                    "Card slot": "No",
+                    "Internal": "Up to 512GB 12GB RAM",
+                    "Features": "UFS 2.1 - 128GB only\n\nUFS 4.0"
+                },
+                "Main Camera": {
+                    "Dual": "50 MP, f/1.8, 26mm (wide), 1/2.76\", 0.64µm, PDAF, OIS\n\n8 MP, f/2.2, 15mm, 120˚ (ultrawide), 1/4.0\", 1.12µm",
+                    "Features": "LED flash, HDR, panorama",
+                    "Video": "4K@30fps, 1080p@30/60/120fps, gyro-EIS, OIS"
+                },
+                "Selfie camera": {
+                    "Single": "32 MP, (wide)",
+                    "Features": "HDR, panorama",
+                    "Video": "Yes"
+                },
+                "Sound": {
+                    "Loudspeaker": "Yes, with stereo speakers (with Dolby Atmos)",
+                    "3.5mm jack": "No",
+                    "Features": "24-bit/192kHz Hi-Res &amp; Hi-Res wireless audio"
+                },
+                "Comms": {
+                    "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band, Wi-Fi Direct",
+                    "Bluetooth": "5.4, A2DP, LE",
+                    "Positioning": "GPS, GALILEO, GLONASS, QZSS, BDS",
+                    "NFC": "Yes (market/region dependent)",
+                    "Infrared port": "Yes",
+                    "Radio": "No",
+                    "USB": "USB Type-C 2.0, OTG"
+                },
+                "Features": {
+                    "Sensors": "Fingerprint (under display, optical), accelerometer, gyro, compass, proximity"
+                },
+                "Battery": {
+                    "Type": "Si/C Li-Ion 9210 mAh",
+                    "Charging": "100W wired, PD3.0\n\n22.5W reverse wired"
+                },
+                "Misc": {
+                    "Colors": "Black, Purple, Cloud Blush, Green",
+                    "Models": "2609FRA74G"
+                }
+            },
+            "sourceUrl": "https://www.gsmarena.com/xiaomi_redmi_note_17_pro_max-14845.php",
+            "fetchedAt": "2026-08-01"
+        },
+        {
+            "slug": "xiaomi_17t_pro-14651",
+            "brand": "Xiaomi",
+            "name": "Xiaomi 17T Pro",
+            "category": "phone",
+            "imageUrl": "https://fdn2.gsmarena.com/vv/pics/xiaomi/xiaomi-17t-pro-0.jpg",
+            "thumbUrl": "https://fdn2.gsmarena.com/vv/pics/xiaomi/xiaomi-17t-pro-0.jpg",
+            "deviceImages": [
+                {
+                    "color": "Default",
+                    "url": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-17t-pro.jpg"
+                },
+                {
+                    "color": "Default",
+                    "url": "https://fdn2.gsmarena.com/vv/pics/xiaomi/xiaomi-17t-pro-0.jpg"
+                },
+                {
+                    "color": "Default",
+                    "url": "https://fdn2.gsmarena.com/vv/pics/xiaomi/xiaomi-17t-pro-2.jpg"
+                }
+            ],
+            "reviewUrl": "https://www.gsmarena.com/xiaomi_17t_pro-review-2965.php",
+            "releaseDate": "Released 2026, May 28",
+            "dimensions": "219g, 8.3mm thickness",
+            "os": "Android 16, up to Android 17, HyperOS 3",
+            "storage": "256GB/512GB/1TB storage, no card slot",
+            "specifications": {
+                "Network": {
+                    "Technology": "<a href=\"#\" class=\"link-network-detail collapse\" data-spec=\"nettech\">GSM / HSPA / LTE / 5G</a>",
+                    "2G bands": "GSM 850 / 900 / 1800 / 1900",
+                    "3G bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+                    "4G bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 25, 26, 28, 32, 34, 38, 39, 40, 41, 42, 48, 66, 71",
+                    "5G bands": "1, 2, 3, 5, 7, 8, 12, 20, 25, 26, 28, 34, 38, 39, 40, 41, 48, 66, 71, 75, 77, 78 SA/NSA",
+                    "Speed": "HSPA, LTE, 5G"
+                },
+                "Launch": {
+                    "Announced": "2026, May 28",
+                    "Status": "Available. Released 2026, May 28"
+                },
+                "Body": {
+                    "Dimensions": "162.2 x 77.5 x 8.3 mm (6.39 x 3.05 x 0.33 in)",
+                    "Weight": "219 g (7.72 oz)",
+                    "Build": "Glass front (Gorilla Glass 7i), aluminum frame, glass back (Gorilla Glass 7i)",
+                    "SIM": "· Nano-SIM + Nano-SIM + <a href=\"glossary.php3?term=esim\">eSIM</a> + eSIM (max 2 at a time)\n· Nano-SIM + Nano-SIM",
+                    "Features": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)"
+                },
+                "Display": {
+                    "Type": "AMOLED, 68B colors, 144Hz, 3840Hz PWM, Dolby Vision, HDR10+, 600 nits (typ), 2000 nits (HBM), 3500 nits (peak)",
+                    "Size": "6.83 inches, 114.5 cm<sup>2</sup> (~91.1% screen-to-body ratio)",
+                    "Resolution": "1280 x 2772 pixels, 19.5:9 ratio (~447 ppi density)",
+                    "Protection": "Corning Gorilla Glass 7i, Mohs level 5"
+                },
+                "Platform": {
+                    "OS": "Android 16, upgradable to Android 17, HyperOS 3",
+                    "Chipset": "Mediatek Dimensity 9500 (3 nm)",
+                    "CPU": "Octa-core (1x4.21 GHz C1-Ultra &amp; 3x3.5 GHz C1-Premium &amp; 4x2.7 GHz C1-Pro)",
+                    "GPU": "Mali-G1 Ultra MC12"
+                },
+                "Memory": {
+                    "Card slot": "No",
+                    "Internal": "256GB 12GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 12GB RAM",
+                    "Features": "UFS 4.1"
+                },
+                "Main Camera": {
+                    "Triple": "50 MP, f/1.7, 23mm (wide), 1/1.31\", 1.2µm, multi-directional PDAF (9.5cm - ∞), OIS\n\n50 MP, f/3.0, 115mm (periscope telephoto), 1/2.76\", 0.64µm, PDAF (30cm - ∞), OIS, 5x optical zoom\n\n12 MP, f/2.2, 15mm, 120˚ (ultrawide), 1/3.06\", 1.12µm",
+                    "Features": "Leica lens, Color spectrum sensor, Ultra HDR, LED flash, HDR, panorama",
+                    "Video": "8K@30fps, 4K@30/60/120fps, 1080p@30/60/120/240/960fps, gyro-EIS, 10-bit Rec. 2020, HDR10+, Log"
+                },
+                "Selfie camera": {
+                    "Single": "32 MP, f/2.2, 21mm (wide), 1/3.42\", 0.64µm",
+                    "Features": "HDR",
+                    "Video": "4K@30fps, 1080p@30/60fps, HDR10+"
+                },
+                "Sound": {
+                    "Loudspeaker": "Yes, with stereo speakers (with Dolby Atmos)",
+                    "3.5mm jack": "No",
+                    "Features": "24-bit/192kHz Hi-Res &amp; Hi-Res Wireless audio"
+                },
+                "Comms": {
+                    "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6e/7, dual-band, Wi-Fi Direct",
+                    "Bluetooth": "6.0, A2DP, LE",
+                    "Positioning": "GPS (L1+L5), BDS (B1I+B1C+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), NavIC (L5), GLONASS",
+                    "NFC": "Yes (market/region dependent)",
+                    "Infrared port": "Yes",
+                    "Radio": "No",
+                    "USB": "USB Type-C 2.0, OTG"
+                },
+                "Features": {
+                    "Sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass"
+                },
+                "Battery": {
+                    "Type": "Si/C Li-Ion 7000 mAh",
+                    "Charging": "100W wired, 100W PPS, PD3.0, QC4\n\n50W wireless\n\n22.5W reverse wired"
+                },
+                "Misc": {
+                    "Colors": "Deep Blue, Deep Violet, Black",
+                    "Models": "2602EPTC0G",
+                    "Price": "<a href=\"xiaomi_17t_pro_5g-price-14651.php\">$ 830.00 / £ 761.84 / € 738.00</a>"
+                },
+                "Our Tests": {
+                    "Performance": "AnTuTu: 2795030 (v10), 3352325 (v11)\n\nGeekBench: 9766 (v6)\n\n3DMark: 6939 (Wild Life Extreme)",
+                    "Display": "<a class=\"noUnd\" href=\"xiaomi_17t_pro-review-2965p3.php#dt\">1069 nits max brightness (measured)</a>",
+                    "Loudspeaker": "<a class=\"noUnd\" href=\"xiaomi_17t_pro-review-2965p3.php#lt\">-25.6 LUFS (Very good)</a>",
+                    "Battery": "<div style=\"position:relative;\">\n<a href=\"xiaomi_17t_pro-review-2965p3.php#bt\" data-battery2=\"36:45_21:44_28:21_12:17\" onclick=\"showBatteryPopup(event, 14651); \" class=\"v2\">Active use score 21:41h</a><div class=\"popover top\" id=\"battery-popover\" style=\"display: none;\"></div>\n</div>"
+                },
+                "EU LABEL": {
+                    "Energy": "Class A",
+                    "Battery": "70:55h endurance, 1000 cycles",
+                    "Free fall": "Class B (180 falls)",
+                    "Repairability": "Class C"
+                }
+            },
+            "sourceUrl": "https://www.gsmarena.com/xiaomi_17t_pro-14651.php",
+            "fetchedAt": "2026-08-01"
+        },
+        {
+            "slug": "xiaomi_17t-14652",
+            "brand": "Xiaomi",
+            "name": "Xiaomi 17T",
+            "category": "phone",
+            "imageUrl": "https://fdn2.gsmarena.com/vv/pics/xiaomi/xiaomi-17t-0.jpg",
+            "thumbUrl": "https://fdn2.gsmarena.com/vv/pics/xiaomi/xiaomi-17t-0.jpg",
+            "deviceImages": [
+                {
+                    "color": "Default",
+                    "url": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-17t.jpg"
+                },
+                {
+                    "color": "Default",
+                    "url": "https://fdn2.gsmarena.com/vv/pics/xiaomi/xiaomi-17t-0.jpg"
+                },
+                {
+                    "color": "Default",
+                    "url": "https://fdn2.gsmarena.com/vv/pics/xiaomi/xiaomi-17t-2.jpg"
+                }
+            ],
+            "reviewUrl": "https://www.gsmarena.com/xiaomi_17t-review-2967.php",
+            "releaseDate": "Released 2026, May 28",
+            "dimensions": "200g, 8.2mm thickness",
+            "os": "Android 16, HyperOS 3",
+            "storage": "256GB/512GB storage, no card slot",
+            "specifications": {
+                "Network": {
+                    "Technology": "<a href=\"#\" class=\"link-network-detail collapse\" data-spec=\"nettech\">GSM / HSPA / LTE / 5G</a>",
+                    "2G bands": "GSM 850 / 900 / 1800 / 1900",
+                    "3G bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+                    "4G bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 26, 28, 32, 34, 38, 39, 40, 41, 42, 48, 66, 71",
+                    "5G bands": "1, 2, 3, 5, 7, 8, 12, 20, 26, 28, 34, 38, 39, 40, 41, 48, 66, 71, 75, 77, 78 SA/NSA",
+                    "Speed": "HSPA, LTE, 5G"
+                },
+                "Launch": {
+                    "Announced": "2026, May 28",
+                    "Status": "Available. Released 2026, May 28"
+                },
+                "Body": {
+                    "Dimensions": "157.6 x 75.2 x 8.2 mm (6.20 x 2.96 x 0.32 in)",
+                    "Weight": "200 g (7.05 oz)",
+                    "Build": "Glass front (Gorilla Glass 7i), plastic frame, glass-fiber reinforced plastic back (Gorilla Glass 7i)",
+                    "SIM": "· Nano-SIM + Nano-SIM + <a href=\"glossary.php3?term=esim\">eSIM</a> + eSIM (max 2 at a time)\n· Nano-SIM + Nano-SIM",
+                    "Features": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)"
+                },
+                "Display": {
+                    "Type": "AMOLED, 68B colors, 120Hz, 3840Hz PWM, Dolby Vision, HDR10+, 3500 nits (peak)",
+                    "Size": "6.59 inches, 106.4 cm<sup>2</sup> (~89.8% screen-to-body ratio)",
+                    "Resolution": "1268 x 2756 pixels, 19.5:9 ratio (~460 ppi density)",
+                    "Protection": "Corning Gorilla Glass 7i, Mohs level 5"
+                },
+                "Platform": {
+                    "OS": "Android 16, HyperOS 3",
+                    "Chipset": "Mediatek Dimensity 8500 Ultra (4 nm)",
+                    "CPU": "Octa-core (1x3.4 GHz Cortex-A725 &amp; 3x3.2 GHz Cortex-A725 &amp; 4x2.2 GHz Cortex-A725)",
+                    "GPU": "Mali-G720 MC8"
+                },
+                "Memory": {
+                    "Card slot": "No",
+                    "Internal": "256GB 12GB RAM, 512GB 12GB RAM",
+                    "Features": "UFS 4.1"
+                },
+                "Main Camera": {
+                    "Triple": "50 MP, f/1.7, 23mm (wide), 1/1.55\", 1.0µm, PDAF (9cm - ∞), OIS\n\n50 MP, f/3.0, 115mm (periscope telephoto), 1/2.76\", 0.64µm, PDAF (30cm - ∞), OIS, 5x optical zoom\n\n12 MP, f/2.2, 15mm, 120˚  (ultrawide), 1/3.06\", 1.12µm",
+                    "Features": "Leica lens, Color spectrum sensor, Ultra HDR, LED flash, HDR, panorama",
+                    "Video": "4K@30/60fps, 1080p@30/60/120/240/960fps, gyro-EIS, 10-bit Rec. 2020, HDR10+, Log"
+                },
+                "Selfie camera": {
+                    "Single": "32 MP, f/2.2, 21mm (wide), 1/3.42\", 0.64µm",
+                    "Features": "HDR",
+                    "Video": "4K@30fps, 1080p@30/60fps, HDR10+"
+                },
+                "Sound": {
+                    "Loudspeaker": "Yes, with stereo speakers (with Dolby Atmos)",
+                    "3.5mm jack": "No",
+                    "Features": "24-bit/192kHz Hi-Res &amp; Hi-Res Wireless audio"
+                },
+                "Comms": {
+                    "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6e, dual-band or tri-band, Wi-Fi Direct",
+                    "Bluetooth": "6.0, A2DP, LE",
+                    "Positioning": "GPS (L1+L5), BDS (B1I+B1c+B2a), GALILEO (E1+E5a), QZSS (L1+L5), NavIC (L5), GLONASS",
+                    "NFC": "Yes (market/region dependent)",
+                    "Infrared port": "Yes",
+                    "Radio": "No",
+                    "USB": "USB Type-C 2.0, OTG"
+                },
+                "Features": {
+                    "Sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass"
+                },
+                "Battery": {
+                    "Type": "Si/C Li-Ion 6500 mAh - Global\nSi/C Li-Ion 7000 mAh - China only",
+                    "Charging": "67W wired, 50W PPS, PD3.0\n\n22.5W reverse wired"
+                },
+                "Misc": {
+                    "Colors": "Violet, Blue, Opal White, Black",
+                    "Models": "2602DPT53G, 2602DPT53I",
+                    "Price": "<a href=\"xiaomi_17t_5g-price-14652.php\">$ 719.99 / £ 585.00 / € 543.08 / ₹ 64,999</a>"
+                },
+                "Our Tests": {
+                    "Performance": "AnTuTu: 1640834 (v10), 2137999 (v11)\n\nGeekBench: 6607 (v6)\n\n3DMark: 3563 (Wild Life Extreme)",
+                    "Display": "<a class=\"noUnd\" href=\"xiaomi_17t-review-2967p3.php#dt\">1035 nits max brightness (measured)</a>",
+                    "Loudspeaker": "<a class=\"noUnd\" href=\"xiaomi_17t-review-2967p3.php#lt\">-24.6 LUFS (Very good)</a>",
+                    "Battery": "<div style=\"position:relative;\">\n<a href=\"xiaomi_17t-review-2967p3.php#bt\" data-battery2=\"30:52_16:49_21:22_10:13\" onclick=\"showBatteryPopup(event, 14652); \" class=\"v2\">Active use score 17:16h</a><div class=\"popover top\" id=\"battery-popover\" style=\"display: none;\"></div>\n</div>"
+                },
+                "EU LABEL": {
+                    "Energy": "Class A",
+                    "Battery": "65:40h endurance, 1000 cycles",
+                    "Free fall": "Class B (180 falls)",
+                    "Repairability": "Class C"
+                }
+            },
+            "sourceUrl": "https://www.gsmarena.com/xiaomi_17t-14652.php",
+            "fetchedAt": "2026-08-01"
+        },
+        {
+            "slug": "xiaomi-redmi-note-15-5g-global-14328",
+            "brand": "Xiaomi",
+            "name": "Xiaomi Redmi Note 15",
+            "category": "phone",
+            "imageUrl": "https://fdn2.gsmarena.com/vv/pics/xiaomi/xiaomi-redmi-note-15-global-1.jpg",
+            "thumbUrl": "https://fdn2.gsmarena.com/vv/pics/xiaomi/xiaomi-redmi-note-15-global-1.jpg",
+            "deviceImages": [
+                {
+                    "color": "Default",
+                    "url": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-note-15-global.jpg"
+                },
+                {
+                    "color": "Default",
+                    "url": "https://fdn2.gsmarena.com/vv/pics/xiaomi/xiaomi-redmi-note-15-global-1.jpg"
+                },
+                {
+                    "color": "Default",
+                    "url": "https://fdn2.gsmarena.com/vv/pics/xiaomi/xiaomi-redmi-note-15-global-2.jpg"
+                }
+            ],
+            "reviewUrl": "https://www.gsmarena.com/redmi_note_15_5g-review-2927.php",
+            "releaseDate": "Released 2026, January 06",
+            "dimensions": "178g, 7.4mm thickness",
+            "os": "Android 15, up to 4 major upgrades, HyperOS 2",
+            "storage": "128GB/256GB/512GB storage, microSDXC",
+            "specifications": {
+                "Network": {
+                    "Technology": "<a href=\"#\" class=\"link-network-detail collapse\" data-spec=\"nettech\">GSM / HSPA / LTE / 5G</a>",
+                    "2G bands": "GSM 850 / 900 / 1800 / 1900",
+                    "3G bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100 - International",
+                    "4G bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 26, 28, 32, 38, 40, 41, 42, 48, 66, 71 - International",
+                    "5G bands": "1, 2, 3, 5, 7, 8, 12, 20, 26, 28, 38, 40, 41, 48, 66, 71, 77, 78 SA/NSA - International",
+                    "Speed": "HSPA, LTE, 5G",
+                    "Features": "HSDPA 850 / 900 / 2100 - India\n1, 3, 5, 8, 28, 40, 41 - India\n1, 3, 5, 8, 28, 40, 78 SA/NSA - India"
+                },
+                "Launch": {
+                    "Announced": "2025, December 18",
+                    "Status": "Available. Released 2026, January 06"
+                },
+                "Body": {
+                    "Dimensions": "164 x 75.4 x 7.4 mm (6.46 x 2.97 x 0.29 in)",
+                    "Weight": "178 g (6.28 oz)",
+                    "Build": "Glass front, plastic frame, plastic back",
+                    "SIM": "Nano-SIM + Nano-SIM",
+                    "Features": "IP66 dust tight and water resistant (high pressure water jets)\n\nDrop resistant up to 1.7m\n\nMIL-STD-810H compliant*\n\n* does not guarantee ruggedness or use in extreme conditions"
+                },
+                "Display": {
+                    "Type": "AMOLED, 68B colors, 120Hz, 3840Hz PWM, HDR10+, 800 nits (typ), 3200 nits (peak)",
+                    "Size": "6.77 inches, 110.9 cm<sup>2</sup> (~89.7% screen-to-body ratio)",
+                    "Resolution": "1080 x 2392 pixels (~388 ppi density)",
+                    "Protection": "Scratch/drop-resistant glass, Mohs level 5"
+                },
+                "Platform": {
+                    "OS": "Android 15, up to 4 major Android upgrades, HyperOS 2",
+                    "Chipset": "Qualcomm SM6475-AB Snapdragon 6 Gen 3 (4 nm)",
+                    "CPU": "Octa-core (4x2.4 GHz Cortex-A78 &amp; 4x1.8 GHz Cortex-A55)",
+                    "GPU": "Adreno 710"
+                },
+                "Memory": {
+                    "Card slot": "microSDXC (uses shared SIM slot)",
+                    "Internal": "128GB 6GB RAM, 128GB 8GB RAM, 256GB 8GB RAM, 512GB 8GB RAM, 512GB 12GB RAM",
+                    "Features": "UFS 2.2"
+                },
+                "Main Camera": {
+                    "Dual": "108 MP, f/1.7, 24mm (wide), 1/1.67\", 0.64µm, PDAF, OIS\n\n8 MP, f/2.2, 16mm (ultrawide), 1/4.0\", 1.12µm",
+                    "Features": "LED flash, HDR, panorama",
+                    "Video": "4K@30fps, 1080p@30fps, gyro-EIS, OIS"
+                },
+                "Selfie camera": {
+                    "Single": "20 MP, f/2.2, 21mm (wide), 1/4.0\"",
+                    "Video": "1080p@30fps"
+                },
+                "Sound": {
+                    "Loudspeaker": "Yes, with stereo speakers (with Dolby Atmos)",
+                    "3.5mm jack": "No",
+                    "Features": "24-bit/192kHz Hi-Res audio"
+                },
+                "Comms": {
+                    "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+                    "Bluetooth": "5.1 or 5.3, A2DP, LE",
+                    "Positioning": "GPS, GLONASS, BDS, GALILEO",
+                    "NFC": "Yes (market/region dependent)",
+                    "Infrared port": "Yes",
+                    "Radio": "No",
+                    "USB": "USB Type-C 2.0, OTG"
+                },
+                "Features": {
+                    "Sensors": "Fingerprint (under display, optical), accelerometer, gyro, compass",
+                    "Features": "Virtual proximity sensing"
+                },
+                "Battery": {
+                    "Type": "Si/C Li-Ion 5520 mAh",
+                    "Charging": "45W wired\n\n18W reverse wired"
+                },
+                "Misc": {
+                    "Colors": "Black, Glacier Blue, Mist Purple",
+                    "Models": "25096RA9BG, 25098RA98G",
+                    "SAR EU": "1.00 W/kg (head) &nbsp; &nbsp; 0.99 W/kg (body) &nbsp; &nbsp;",
+                    "Price": "<a href=\"xiaomi_redmi_note_15_5g_(global)-price-14328.php\">$ 246.01 / £ 201.22 / € 225.90 / ₹ 23,949</a>"
+                },
+                "Our Tests": {
+                    "Performance": "AnTuTu: 637266 (v10)\n\nGeekBench: 2958 (v6)\n\n3DMark: 861 (Wild Life Extreme)",
+                    "Display": "<a class=\"noUnd\" href=\"redmi_note_15-review-2927p3.php#dt\">1524 nits max brightness (measured)</a>",
+                    "Loudspeaker": "<a class=\"noUnd\" href=\"redmi_note_15-review-2927p3.php#lt\">-23.4 LUFS (Very good)</a>",
+                    "Battery": "<div style=\"position:relative;\">\n<a href=\"redmi_note_15-review-2927p3.php#bt\" data-battery2=\"31:42_13:28_21:17_7:12\" onclick=\"showBatteryPopup(event, 14328); \" class=\"v2\">Active use score 14:12h</a><div class=\"popover top\" id=\"battery-popover\" style=\"display: none;\"></div>\n</div>"
+                },
+                "EU LABEL": {
+                    "Energy": "Class B",
+                    "Battery": "51:22h endurance, 1000 cycles",
+                    "Free fall": "Class A (270 falls)",
+                    "Repairability": "Class C"
+                }
+            },
+            "sourceUrl": "https://www.gsmarena.com/xiaomi-redmi-note-15-5g-global-14328.php",
+            "fetchedAt": "2026-08-01"
+        },
+        {
+            "slug": "samsung-galaxy-a56-13603",
+            "brand": "Samsung",
+            "name": "Samsung Galaxy A56",
+            "category": "phone",
+            "imageUrl": "https://fdn2.gsmarena.com/vv/pics/samsung/samsung-galaxy-a56-1.jpg",
+            "thumbUrl": "https://fdn2.gsmarena.com/vv/pics/samsung/samsung-galaxy-a56-1.jpg",
+            "deviceImages": [
+                {
+                    "color": "Default",
+                    "url": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-a56-.jpg"
+                },
+                {
+                    "color": "Default",
+                    "url": "https://fdn2.gsmarena.com/vv/pics/samsung/samsung-galaxy-a56-1.jpg"
+                },
+                {
+                    "color": "Default",
+                    "url": "https://fdn2.gsmarena.com/vv/pics/samsung/samsung-galaxy-a56-2.jpg"
+                }
+            ],
+            "reviewUrl": "https://www.gsmarena.com/samsung_galaxy_a56-review-2812.php",
+            "releaseDate": "Released 2025, March 10",
+            "dimensions": "198g, 7.4mm thickness",
+            "os": "Android 15, up to 6 major upgrades",
+            "storage": "128GB/256GB storage, no card slot",
+            "specifications": {
+                "Network": {
+                    "Technology": "<a href=\"#\" class=\"link-network-detail collapse\" data-spec=\"nettech\">GSM / HSPA / LTE / 5G</a>",
+                    "2G bands": "GSM 850 / 900 / 1800 / 1900",
+                    "3G bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+                    "4G bands": "1, 2, 3, 4, 5, 7, 8, 12, 17, 20, 25, 26, 28, 32, 38, 40, 41, 66 - International",
+                    "5G bands": "1, 3, 5, 7, 8, 20, 28, 38, 40, 41, 66, 77, 78 SA/NSA/Sub6 - International",
+                    "Speed": "HSPA, LTE, 5G",
+                    "Features": "1, 2, 3, 4, 5, 7, 12, 13, 14, 20, 25, 26, 28, 29, 30, 38, 39, 40, 41, 48, 66, 71 - USA\n2, 5, 25, 41, 66, 71, 77, 78 SA/NSA/Sub6 - USA"
+                },
+                "Launch": {
+                    "Announced": "2025, March 02",
+                    "Status": "Available. Released 2025, March 10"
+                },
+                "Body": {
+                    "Dimensions": "162.2 x 77.5 x 7.4 mm (6.39 x 3.05 x 0.29 in)",
+                    "Weight": "198 g (6.98 oz)",
+                    "Build": "Glass front (Gorilla Glass Victus+), glass back (Gorilla Glass Victus+), aluminum frame",
+                    "SIM": "· Nano-SIM + <a href=\"glossary.php3?term=esim\">eSIM</a>\n· Nano-SIM + Nano-SIM + eSIM + eSIM (max 2 at a time)",
+                    "Features": "IP67 dust/water resistant (up to 1m for 30 min)"
+                },
+                "Display": {
+                    "Type": "Super AMOLED, 120Hz, HDR10+, 1200 nits (HBM), 1900 nits (peak)",
+                    "Size": "6.7 inches, 110.2 cm<sup>2</sup> (~87.7% screen-to-body ratio)",
+                    "Resolution": "1080 x 2340 pixels, 19.5:9 ratio (~385 ppi density)",
+                    "Protection": "Corning Gorilla Glass Victus+, Mohs level 5"
+                },
+                "Platform": {
+                    "OS": "Android 15, up to 6 major Android upgrades, One UI 8.5",
+                    "Chipset": "Exynos 1580 (4 nm)",
+                    "CPU": "Octa-core (1x2.9 GHz Cortex-A720 &amp; 3x2.6 GHz Cortex-A720 &amp; 4x1.9 GHz Cortex-A520)",
+                    "GPU": "Xclipse 540"
+                },
+                "Memory": {
+                    "Card slot": "No",
+                    "Internal": "128GB 6GB RAM, 128GB 8GB RAM, 256GB 6GB RAM, 256GB 8GB RAM, 256GB 12GB RAM",
+                    "Features": "UFS 3.1"
+                },
+                "Main Camera": {
+                    "Triple": "50 MP, f/1.8, (wide), 1/1.56\", 1.0µm, PDAF, OIS\n\n12 MP, f/2.2, 123˚ (ultrawide), 1/3.06\", 1.12µm\n\n5 MP, f/2.4, (macro)",
+                    "Features": "Best Face, LED flash, panorama, HDR",
+                    "Video": "4K@30fps, 1080p@30/60fps, gyro-EIS"
+                },
+                "Selfie camera": {
+                    "Single": "12 MP, f/2.2, (wide)",
+                    "Video": "4K@30fps, 1080p@30fps, 1080p@60fps (regional availability), 10-bit HDR"
+                },
+                "Sound": {
+                    "Loudspeaker": "Yes, with stereo speakers",
+                    "3.5mm jack": "No"
+                },
+                "Comms": {
+                    "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band, Wi-Fi Direct",
+                    "Bluetooth": "5.3, A2DP, LE",
+                    "Positioning": "GPS, GALILEO, GLONASS, BDS, QZSS",
+                    "NFC": "Yes (market/region dependent)",
+                    "Radio": "No",
+                    "USB": "USB Type-C 2.0, OTG"
+                },
+                "Features": {
+                    "Sensors": "Fingerprint (under display, optical), accelerometer, gyro, compass",
+                    "Features": "Virtual Proximity Sensing"
+                },
+                "Battery": {
+                    "Type": "5000 mAh",
+                    "Charging": "45W wired, 65% in 30 min, 100% in 68 min"
+                },
+                "Misc": {
+                    "Colors": "Pink, Olive, Graphite, Lightgray",
+                    "Models": "SM-A566V, SM-A566B, SM-A566B/DS, SM-A566E, SM-A566E/DS, SM-A5660, SM-A566U, SM-A566U1, SM-A566W, SM-A566S",
+                    "SAR": "1.32 W/kg (head) &nbsp; &nbsp;",
+                    "SAR EU": "0.61 W/kg (head) &nbsp; &nbsp; 1.05 W/kg (body) &nbsp; &nbsp;",
+                    "Price": "<a href=\"samsung_galaxy_a56-price-13603.php\">$ 329.00 / £ 212.65 / € 310.82 / ₹ 34,999</a>"
+                },
+                "Our Tests": {
+                    "Performance": "AnTuTu: 908689 (v10)\n\nGeekBench: 3899 (v6)\n\n3DMark: 1332 (Wild Life Extreme)",
+                    "Display": "<a class=\"noUnd\" href=\"samsung_galaxy_a56-review-2812p3.php\">1213 nits max brightness (measured)</a>",
+                    "Loudspeaker": "<a class=\"noUnd\" href=\"samsung_galaxy_a56-review-2812p3.php#lt\">-26.2 LUFS (Good)</a>",
+                    "Battery": "<div style=\"position:relative;\">\n<a href=\"samsung_galaxy_a56-review-2812p3.php#bt\" data-battery2=\"34:02_12:27_16:22_5:52\" onclick=\"showBatteryPopup(event, 13603); \" class=\"v2\">Active use score 12:08h</a><div class=\"popover top\" id=\"battery-popover\" style=\"display: none;\"></div>\n</div>"
+                },
+                "EU LABEL": {
+                    "Energy": "Class B",
+                    "Battery": "44:34h endurance, 2000 cycles",
+                    "Free fall": "Class A (270 falls)",
+                    "Repairability": "Class C"
+                }
+            },
+            "sourceUrl": "https://www.gsmarena.com/samsung-galaxy-a56-13603.php",
+            "fetchedAt": "2026-08-01"
+        },
+        {
+            "slug": "samsung-galaxy-s24-ultra-12910",
+            "brand": "Samsung",
+            "name": "Samsung Tecno Pova 6",
+            "category": "phone",
+            "imageUrl": "https://fdn2.gsmarena.com/vv/pics/tecno/tecno-pova-6-01.jpg",
+            "thumbUrl": "https://fdn2.gsmarena.com/vv/pics/tecno/tecno-pova-6-01.jpg",
+            "deviceImages": [
+                {
+                    "color": "Default",
+                    "url": "https://fdn2.gsmarena.com/vv/bigpic/tecno-pova-6.jpg"
+                },
+                {
+                    "color": "Default",
+                    "url": "https://fdn2.gsmarena.com/vv/pics/tecno/tecno-pova-6-01.jpg"
+                },
+                {
+                    "color": "Default",
+                    "url": "https://fdn2.gsmarena.com/vv/pics/tecno/tecno-pova-6-02.jpg"
+                },
+                {
+                    "color": "Default",
+                    "url": "https://fdn2.gsmarena.com/vv/pics/tecno/tecno-pova-6-03.jpg"
+                }
+            ],
+            "reviewUrl": null,
+            "releaseDate": "Released 2024, May",
+            "dimensions": "195g, 7.9mm thickness",
+            "os": "Android 14, HIOS 14",
+            "storage": "256GB storage, no card slot",
+            "specifications": {
+                "Network": {
+                    "Technology": "<a href=\"#\" class=\"link-network-detail collapse\" data-spec=\"nettech\">GSM / HSPA / LTE</a>",
+                    "2G bands": "GSM 850 / 900 / 1800 / 1900",
+                    "3G bands": "HSDPA 850 / 900 / 2100",
+                    "4G bands": "LTE",
+                    "Speed": "HSPA, LTE"
+                },
+                "Launch": {
+                    "Announced": "2024, April 04",
+                    "Status": "Available. Released 2024, May"
+                },
+                "Body": {
+                    "Dimensions": "166.2 x 76.8 x 7.9 mm (6.54 x 3.02 x 0.31 in)",
+                    "Weight": "195 g (6.88 oz)",
+                    "SIM": "Nano-SIM + Nano-SIM",
+                    "Features": "IP53 dust protected and water resistant\n\n(vertical water sprays)"
+                },
+                "Display": {
+                    "Type": "AMOLED, 1B colors, 120Hz, 1300 nits (peak)",
+                    "Size": "6.78 inches, 109.2 cm<sup>2</sup> (~85.5% screen-to-body ratio)",
+                    "Resolution": "1080 x 2460 pixels (~396 ppi density)"
+                },
+                "Platform": {
+                    "OS": "Android 14, HIOS 14",
+                    "Chipset": "Mediatek Helio G99 Ultimate (6 nm)",
+                    "CPU": "Octa-core (2x2.2 GHz Cortex-A76 &amp; 6x2.0 GHz Cortex-A55)",
+                    "GPU": "Mali-G57 MC2"
+                },
+                "Memory": {
+                    "Card slot": "No",
+                    "Internal": "256GB 8GB RAM, 256GB 12GB RAM"
+                },
+                "Main Camera": {
+                    "Single": "108 MP, (wide), 0.7µm, PDAF",
+                    "Features": "Quad-LED flash",
+                    "Video": "1440p@30fps, 1080p@30/60fps"
+                },
+                "Selfie camera": {
+                    "Single": "32 MP, (wide)",
+                    "Features": "Dual-LED dual-tone flash",
+                    "Video": "1440p@30fps, 1080p@30/60fps"
+                },
+                "Sound": {
+                    "Loudspeaker": "Yes, with stereo speakers",
+                    "3.5mm jack": "Yes",
+                    "Features": "24-bit/192kHz Hi-Res &amp; Hi-Res wireless audio"
+                },
+                "Comms": {
+                    "WLAN": "Yes",
+                    "Bluetooth": "Yes",
+                    "Positioning": "GPS, GLONASS, GALILEO, BDS",
+                    "NFC": "Yes",
+                    "Infrared port": "Yes",
+                    "Radio": "FM radio",
+                    "USB": "USB Type-C 2.0"
+                },
+                "Features": {
+                    "Sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass"
+                },
+                "Battery": {
+                    "Type": "6000 mAh",
+                    "Charging": "70W wired, 50% in 20 min, 100% in 50 min\n\n10W reverse wired"
+                },
+                "Misc": {
+                    "Colors": "Interstellar Blue, Comet Green, Meteorite Grey",
+                    "Price": "About 490 EUR"
+                }
+            },
+            "sourceUrl": "https://www.gsmarena.com/samsung-galaxy-s24-ultra-12910.php",
+            "fetchedAt": "2026-08-01"
+        },
+        {
+            "slug": "samsung-galaxy-s25-ultra-13322",
+            "brand": "Samsung",
+            "name": "Samsung Galaxy S25 Ultra",
+            "category": "phone",
+            "imageUrl": "https://fdn2.gsmarena.com/vv/pics/samsung/samsung-galaxy-s25-ultra-sm-s938-1.jpg",
+            "thumbUrl": "https://fdn2.gsmarena.com/vv/pics/samsung/samsung-galaxy-s25-ultra-sm-s938-1.jpg",
+            "deviceImages": [
+                {
+                    "color": "Default",
+                    "url": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-s25-ultra-sm-s938.jpg"
+                },
+                {
+                    "color": "Default",
+                    "url": "https://fdn2.gsmarena.com/vv/pics/samsung/samsung-galaxy-s25-ultra-sm-s938-1.jpg"
+                },
+                {
+                    "color": "Default",
+                    "url": "https://fdn2.gsmarena.com/vv/pics/samsung/samsung-galaxy-s25-ultra-sm-s938-2.jpg"
+                },
+                {
+                    "color": "Default",
+                    "url": "https://fdn2.gsmarena.com/vv/pics/samsung/samsung-galaxy-s25-ultra-sm-s938-3.jpg"
+                },
+                {
+                    "color": "Default",
+                    "url": "https://fdn2.gsmarena.com/vv/pics/samsung/samsung-galaxy-s25-ultra-sm-s938-4.jpg"
+                }
+            ],
+            "reviewUrl": "https://www.gsmarena.com/samsung_galaxy_s25_ultra-review-2793.php",
+            "releaseDate": "Released 2025, February 03",
+            "dimensions": "218g, 8.2mm thickness",
+            "os": "Android 15, up to 7 major upgrades, One UI 8",
+            "storage": "256GB/512GB/1TB storage, no card slot",
+            "specifications": {
+                "Network": {
+                    "Technology": "<a href=\"#\" class=\"link-network-detail collapse\" data-spec=\"nettech\">GSM / CDMA / HSPA / EVDO / LTE / 5G</a>",
+                    "2G bands": "GSM 850 / 900 / 1800 / 1900",
+                    "3G bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+                    "4G bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 25, 26, 28, 32, 38, 39, 40, 41, 66 - International",
+                    "5G bands": "1, 2, 3, 5, 7, 8, 12, 20, 25, 26, 28, 38, 40, 41, 66, 75, 77, 78 SA/NSA/Sub6 - International",
+                    "Speed": "HSPA, LTE (CA), 5G",
+                    "Features": "CDMA 800 / 1900 &amp; TD-SCDMA\nCDMA2000 1xEV-DO\n1, 2, 3, 4, 5, 7, 8, 12, 13, 14, 18, 19, 20, 25, 26, 28, 29, 30, 38, 39, 40, 41, 48, 66, 71 - USA unlocked\n1, 2, 5, 7, 25, 28, 41, 66, 71, 77, 78, 257, 258, 260, 261 SA/NSA/Sub6/mmWave - USA unlocked"
+                },
+                "Launch": {
+                    "Announced": "2025, January 22",
+                    "Status": "Available. Released 2025, February 03"
+                },
+                "Body": {
+                    "Dimensions": "162.8 x 77.6 x 8.2 mm (6.41 x 3.06 x 0.32 in)",
+                    "Weight": "218 g (7.69 oz)",
+                    "Build": "Glass front (Corning Gorilla Armor 2), glass back (Gorilla Glass Victus 2), titanium frame (grade 5)",
+                    "SIM": "· Nano-SIM + Nano-SIM + <a href=\"glossary.php3?term=esim\">eSIM</a> + eSIM (max 2 at a time) - INT\n· Nano-SIM + eSIM + eSIM (max 2 at a time) - USA\n· Nano-SIM + Nano-SIM - CN",
+                    "Features": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)\n\nStylus"
+                },
+                "Display": {
+                    "Type": "Dynamic LTPO AMOLED 2X, 120Hz, HDR10+, 2600 nits (peak)",
+                    "Size": "6.9 inches, 116.9 cm<sup>2</sup> (~92.5% screen-to-body ratio)",
+                    "Resolution": "1440 x 3120 pixels, 19.5:9 ratio (~498 ppi density)",
+                    "Protection": "Corning Gorilla Armor 2, Mohs level 6",
+                    "Features": "DX anti-reflective coating"
+                },
+                "Platform": {
+                    "OS": "Android 15, up to 7 major Android upgrades, One UI 8",
+                    "Chipset": "Qualcomm SM8750-AC Snapdragon 8 Elite (3 nm)",
+                    "CPU": "Octa-core (2x4.47 GHz Oryon V2 Phoenix L + 6x3.53 GHz Oryon V2 Phoenix M)",
+                    "GPU": "Adreno 830 (1200 MHz)"
+                },
+                "Memory": {
+                    "Card slot": "No",
+                    "Internal": "256GB 12GB RAM, 512GB 12GB RAM, 1TB 12GB RAM, 1TB 16GB RAM",
+                    "Features": "UFS 4.0"
+                },
+                "Main Camera": {
+                    "Quad": "200 MP, f/1.7, 24mm (wide), 1/1.3\", 0.6µm, multi-directional PDAF, OIS\n\n10 MP, f/2.4, 67mm (telephoto), 1/3.52\", 1.12µm, PDAF, OIS, 3x optical zoom\n\n50 MP, f/3.4, 111mm (periscope telephoto), 1/2.52\", 0.7µm, PDAF, OIS, 5x optical zoom\n\n50 MP, f/1.9, 120˚ (ultrawide), 1/2.5\", 0.7µm, dual pixel PDAF, Super Steady video",
+                    "Features": "Laser AF, Best Face, LED flash, auto-HDR, panorama",
+                    "Video": "8K@24/30fps, 4K@30/60/120fps, 1080p@30/60/120/240fps, 10-bit HDR, HDR10+, stereo sound rec., gyro-EIS"
+                },
+                "Selfie camera": {
+                    "Single": "12 MP, f/2.2, 26mm (wide), 1/3.2\", 1.12µm, dual pixel PDAF",
+                    "Features": "HDR, HDR10+",
+                    "Video": "4K@30/60fps, 1080p@30fps"
+                },
+                "Sound": {
+                    "Loudspeaker": "Yes, with stereo speakers",
+                    "3.5mm jack": "No",
+                    "Features": "High-bitrate audio support"
+                },
+                "Comms": {
+                    "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6e/7, tri-band, Wi-Fi Direct",
+                    "Bluetooth": "5.4, A2DP, LE",
+                    "Positioning": "GPS, GLONASS, BDS, GALILEO, QZSS",
+                    "NFC": "Yes",
+                    "Radio": "No",
+                    "USB": "USB Type-C 3.2, DisplayPort 1.2, OTG"
+                },
+                "Features": {
+                    "Sensors": "Fingerprint (under display, ultrasonic), accelerometer, gyro, proximity, compass, barometer",
+                    "Features": "Samsung DeX, Samsung Wireless DeX (desktop experience support)\n\nUltra Wideband (UWB) support"
+                },
+                "Battery": {
+                    "Type": "Li-Ion 5000 mAh",
+                    "Charging": "45W wired, PD3.0, 65% in 30 min\n\n15W wireless (Qi2 Ready)\n\n4.5W reverse wireless"
+                },
+                "Misc": {
+                    "Colors": "Titanium Silver Blue, Titanium Black, Titanium White Silver, Titanium Gray, Titanium Jade Green, Titanium Jet Black, Titanium Pink Gold",
+                    "Models": "SM-S938B, SM-S938B/DS, SM-S938U, SM-S938U1, SM-S938W, SM-S938N, SM-S9380, SM-S938E, SM-S938E/DS",
+                    "SAR": "1.26 W/kg (head) &nbsp; &nbsp; 0.64 W/kg (body) &nbsp; &nbsp;",
+                    "SAR EU": "1.25 W/kg (head) &nbsp; &nbsp; 1.42 W/kg (body) &nbsp; &nbsp;",
+                    "Price": "<a href=\"samsung_galaxy_s25_ultra-price-13322.php\">$ 609.95 / C$ 1,099.75 / £ 659.99 / € 844.00 / ₹ 99,740</a>"
+                },
+                "Our Tests": {
+                    "Performance": "AnTuTu: 2207809 (v10)\n\nGeekBench: 9846 (v6)\n\n3DMark: 6687 (Wild Life Extreme)",
+                    "Display": "<a class=\"noUnd\" href=\"samsung_galaxy_s25_ultra-review-2793p3.php#dt\">1417 nits max brightness (measured)</a>",
+                    "Loudspeaker": "<a class=\"noUnd\" href=\"samsung_galaxy_s25_ultra-review-2793p3.php#lt\">-24.6 LUFS (Very good)</a>",
+                    "Battery": "<div style=\"position:relative;\">\n<a href=\"samsung_galaxy_s25_ultra-review-2793p3.php#bt\" data-battery2=\"36:44_11:19_19:04_10:06\" onclick=\"showBatteryPopup(event, 13322); \" class=\"v2\">Active use score 14:49h</a><div class=\"popover top\" id=\"battery-popover\" style=\"display: none;\"></div>\n</div>"
+                },
+                "EU LABEL": {
+                    "Energy": "Class B",
+                    "Battery": "44:54h endurance, 2000 cycles",
+                    "Free fall": "Class A (270 falls)",
+                    "Repairability": "Class C"
+                }
+            },
+            "sourceUrl": "https://www.gsmarena.com/samsung_galaxy_s25_ultra-13322.php",
+            "fetchedAt": "2026-08-01",
+            "sourceSlug": "samsung_galaxy_s25_ultra-13322"
+        },
+        {
+            "slug": "samsung-galaxy-s25-13618",
+            "brand": "Samsung",
+            "name": "Samsung itel Zeno 10",
+            "category": "phone",
+            "imageUrl": "https://fdn2.gsmarena.com/vv/pics/itel/itel-zeno10-1.jpg",
+            "thumbUrl": "https://fdn2.gsmarena.com/vv/pics/itel/itel-zeno10-1.jpg",
+            "deviceImages": [
+                {
+                    "color": "Default",
+                    "url": "https://fdn2.gsmarena.com/vv/bigpic/itel-zeno10.jpg"
+                },
+                {
+                    "color": "Default",
+                    "url": "https://fdn2.gsmarena.com/vv/pics/itel/itel-zeno10-1.jpg"
+                },
+                {
+                    "color": "Default",
+                    "url": "https://fdn2.gsmarena.com/vv/pics/itel/itel-zeno10-2.jpg"
+                }
+            ],
+            "reviewUrl": null,
+            "releaseDate": "Released 2025, January 10",
+            "dimensions": "186g, 9mm thickness",
+            "os": "Android 14",
+            "storage": "64GB storage, microSDXC",
+            "specifications": {
+                "Network": {
+                    "Technology": "<a href=\"#\" class=\"link-network-detail collapse\" data-spec=\"nettech\">GSM / HSPA / LTE</a>",
+                    "2G bands": "GSM 850 / 900 / 1800 / 1900",
+                    "3G bands": "HSDPA 850 / 900 / 2100",
+                    "4G bands": "LTE",
+                    "Speed": "HSPA, LTE"
+                },
+                "Launch": {
+                    "Announced": "2025, January 02",
+                    "Status": "Available. Released 2025, January 10"
+                },
+                "Body": {
+                    "Dimensions": "164 x 76 x 9 mm (6.46 x 2.99 x 0.35 in)",
+                    "Weight": "186 g (6.56 oz)",
+                    "SIM": "Dual SIM"
+                },
+                "Display": {
+                    "Type": "IPS LCD",
+                    "Size": "6.6 inches, 104.6 cm<sup>2</sup> (~84.0% screen-to-body ratio)",
+                    "Resolution": "720 x 1612 pixels, 20:9 ratio (~267 ppi density)"
+                },
+                "Platform": {
+                    "OS": "Android 14 (Go edition)",
+                    "Chipset": "Unisoc T603 (22 nm)",
+                    "CPU": "Octa-core (4x1.8 GHz Cortex-A55 &amp; 4x1.2 GHz Cortex-A55)",
+                    "GPU": "PowerVR GE8322"
+                },
+                "Memory": {
+                    "Card slot": "microSDXC",
+                    "Internal": "64GB 3GB RAM, 64GB 4GB RAM"
+                },
+                "Main Camera": {
+                    "Single": "8 MP\n\nauxiliary lens",
+                    "Features": "LED flash",
+                    "Video": "Yes"
+                },
+                "Selfie camera": {
+                    "Single": "5 MP",
+                    "Video": "Yes"
+                },
+                "Sound": {
+                    "Loudspeaker": "Yes",
+                    "3.5mm jack": "Yes"
+                },
+                "Comms": {
+                    "WLAN": "Yes",
+                    "Bluetooth": "Yes",
+                    "Positioning": "GPS",
+                    "NFC": "No",
+                    "Radio": "Unspecified",
+                    "USB": "USB Type-C 2.0"
+                },
+                "Features": {
+                    "Sensors": "Fingerprint (side-mounted); unspecified sensors"
+                },
+                "Battery": {
+                    "Type": "5000 mAh",
+                    "Charging": "10W wired"
+                },
+                "Misc": {
+                    "Colors": "Opal purple, Phantom crystal",
+                    "Price": "About 70 EUR"
+                }
+            },
+            "sourceUrl": "https://www.gsmarena.com/samsung-galaxy-s25-13618.php",
+            "fetchedAt": "2026-08-01"
+        },
+        {
+            "slug": "samsung_galaxy_s25_ultra-13322",
+            "brand": "Samsung",
+            "name": "Samsung Galaxy S25 Ultra",
+            "category": "phone",
+            "imageUrl": "https://fdn2.gsmarena.com/vv/pics/samsung/samsung-galaxy-s25-ultra-sm-s938-1.jpg",
+            "thumbUrl": "https://fdn2.gsmarena.com/vv/pics/samsung/samsung-galaxy-s25-ultra-sm-s938-1.jpg",
+            "deviceImages": [
+                {
+                    "color": "Default",
+                    "url": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-s25-ultra-sm-s938.jpg"
+                },
+                {
+                    "color": "Default",
+                    "url": "https://fdn2.gsmarena.com/vv/pics/samsung/samsung-galaxy-s25-ultra-sm-s938-1.jpg"
+                },
+                {
+                    "color": "Default",
+                    "url": "https://fdn2.gsmarena.com/vv/pics/samsung/samsung-galaxy-s25-ultra-sm-s938-2.jpg"
+                },
+                {
+                    "color": "Default",
+                    "url": "https://fdn2.gsmarena.com/vv/pics/samsung/samsung-galaxy-s25-ultra-sm-s938-3.jpg"
+                },
+                {
+                    "color": "Default",
+                    "url": "https://fdn2.gsmarena.com/vv/pics/samsung/samsung-galaxy-s25-ultra-sm-s938-4.jpg"
+                }
+            ],
+            "reviewUrl": "https://www.gsmarena.com/samsung_galaxy_s25_ultra-review-2793.php",
+            "releaseDate": "Released 2025, February 03",
+            "dimensions": "218g, 8.2mm thickness",
+            "os": "Android 15, up to 7 major upgrades, One UI 8",
+            "storage": "256GB/512GB/1TB storage, no card slot",
+            "specifications": {
+                "Network": {
+                    "Technology": "<a href=\"#\" class=\"link-network-detail collapse\" data-spec=\"nettech\">GSM / CDMA / HSPA / EVDO / LTE / 5G</a>",
+                    "2G bands": "GSM 850 / 900 / 1800 / 1900",
+                    "3G bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+                    "4G bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 25, 26, 28, 32, 38, 39, 40, 41, 66 - International",
+                    "5G bands": "1, 2, 3, 5, 7, 8, 12, 20, 25, 26, 28, 38, 40, 41, 66, 75, 77, 78 SA/NSA/Sub6 - International",
+                    "Speed": "HSPA, LTE (CA), 5G",
+                    "Features": "CDMA 800 / 1900 &amp; TD-SCDMA\nCDMA2000 1xEV-DO\n1, 2, 3, 4, 5, 7, 8, 12, 13, 14, 18, 19, 20, 25, 26, 28, 29, 30, 38, 39, 40, 41, 48, 66, 71 - USA unlocked\n1, 2, 5, 7, 25, 28, 41, 66, 71, 77, 78, 257, 258, 260, 261 SA/NSA/Sub6/mmWave - USA unlocked"
+                },
+                "Launch": {
+                    "Announced": "2025, January 22",
+                    "Status": "Available. Released 2025, February 03"
+                },
+                "Body": {
+                    "Dimensions": "162.8 x 77.6 x 8.2 mm (6.41 x 3.06 x 0.32 in)",
+                    "Weight": "218 g (7.69 oz)",
+                    "Build": "Glass front (Corning Gorilla Armor 2), glass back (Gorilla Glass Victus 2), titanium frame (grade 5)",
+                    "SIM": "· Nano-SIM + Nano-SIM + <a href=\"glossary.php3?term=esim\">eSIM</a> + eSIM (max 2 at a time) - INT\n· Nano-SIM + eSIM + eSIM (max 2 at a time) - USA\n· Nano-SIM + Nano-SIM - CN",
+                    "Features": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)\n\nStylus"
+                },
+                "Display": {
+                    "Type": "Dynamic LTPO AMOLED 2X, 120Hz, HDR10+, 2600 nits (peak)",
+                    "Size": "6.9 inches, 116.9 cm<sup>2</sup> (~92.5% screen-to-body ratio)",
+                    "Resolution": "1440 x 3120 pixels, 19.5:9 ratio (~498 ppi density)",
+                    "Protection": "Corning Gorilla Armor 2, Mohs level 6",
+                    "Features": "DX anti-reflective coating"
+                },
+                "Platform": {
+                    "OS": "Android 15, up to 7 major Android upgrades, One UI 8",
+                    "Chipset": "Qualcomm SM8750-AC Snapdragon 8 Elite (3 nm)",
+                    "CPU": "Octa-core (2x4.47 GHz Oryon V2 Phoenix L + 6x3.53 GHz Oryon V2 Phoenix M)",
+                    "GPU": "Adreno 830 (1200 MHz)"
+                },
+                "Memory": {
+                    "Card slot": "No",
+                    "Internal": "256GB 12GB RAM, 512GB 12GB RAM, 1TB 12GB RAM, 1TB 16GB RAM",
+                    "Features": "UFS 4.0"
+                },
+                "Main Camera": {
+                    "Quad": "200 MP, f/1.7, 24mm (wide), 1/1.3\", 0.6µm, multi-directional PDAF, OIS\n\n10 MP, f/2.4, 67mm (telephoto), 1/3.52\", 1.12µm, PDAF, OIS, 3x optical zoom\n\n50 MP, f/3.4, 111mm (periscope telephoto), 1/2.52\", 0.7µm, PDAF, OIS, 5x optical zoom\n\n50 MP, f/1.9, 120˚ (ultrawide), 1/2.5\", 0.7µm, dual pixel PDAF, Super Steady video",
+                    "Features": "Laser AF, Best Face, LED flash, auto-HDR, panorama",
+                    "Video": "8K@24/30fps, 4K@30/60/120fps, 1080p@30/60/120/240fps, 10-bit HDR, HDR10+, stereo sound rec., gyro-EIS"
+                },
+                "Selfie camera": {
+                    "Single": "12 MP, f/2.2, 26mm (wide), 1/3.2\", 1.12µm, dual pixel PDAF",
+                    "Features": "HDR, HDR10+",
+                    "Video": "4K@30/60fps, 1080p@30fps"
+                },
+                "Sound": {
+                    "Loudspeaker": "Yes, with stereo speakers",
+                    "3.5mm jack": "No",
+                    "Features": "High-bitrate audio support"
+                },
+                "Comms": {
+                    "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6e/7, tri-band, Wi-Fi Direct",
+                    "Bluetooth": "5.4, A2DP, LE",
+                    "Positioning": "GPS, GLONASS, BDS, GALILEO, QZSS",
+                    "NFC": "Yes",
+                    "Radio": "No",
+                    "USB": "USB Type-C 3.2, DisplayPort 1.2, OTG"
+                },
+                "Features": {
+                    "Sensors": "Fingerprint (under display, ultrasonic), accelerometer, gyro, proximity, compass, barometer",
+                    "Features": "Samsung DeX, Samsung Wireless DeX (desktop experience support)\n\nUltra Wideband (UWB) support"
+                },
+                "Battery": {
+                    "Type": "Li-Ion 5000 mAh",
+                    "Charging": "45W wired, PD3.0, 65% in 30 min\n\n15W wireless (Qi2 Ready)\n\n4.5W reverse wireless"
+                },
+                "Misc": {
+                    "Colors": "Titanium Silver Blue, Titanium Black, Titanium White Silver, Titanium Gray, Titanium Jade Green, Titanium Jet Black, Titanium Pink Gold",
+                    "Models": "SM-S938B, SM-S938B/DS, SM-S938U, SM-S938U1, SM-S938W, SM-S938N, SM-S9380, SM-S938E, SM-S938E/DS",
+                    "SAR": "1.26 W/kg (head) &nbsp; &nbsp; 0.64 W/kg (body) &nbsp; &nbsp;",
+                    "SAR EU": "1.25 W/kg (head) &nbsp; &nbsp; 1.42 W/kg (body) &nbsp; &nbsp;",
+                    "Price": "<a href=\"samsung_galaxy_s25_ultra-price-13322.php\">$ 609.95 / C$ 1,099.75 / £ 659.99 / € 844.00 / ₹ 99,740</a>"
+                },
+                "Our Tests": {
+                    "Performance": "AnTuTu: 2207809 (v10)\n\nGeekBench: 9846 (v6)\n\n3DMark: 6687 (Wild Life Extreme)",
+                    "Display": "<a class=\"noUnd\" href=\"samsung_galaxy_s25_ultra-review-2793p3.php#dt\">1417 nits max brightness (measured)</a>",
+                    "Loudspeaker": "<a class=\"noUnd\" href=\"samsung_galaxy_s25_ultra-review-2793p3.php#lt\">-24.6 LUFS (Very good)</a>",
+                    "Battery": "<div style=\"position:relative;\">\n<a href=\"samsung_galaxy_s25_ultra-review-2793p3.php#bt\" data-battery2=\"36:44_11:19_19:04_10:06\" onclick=\"showBatteryPopup(event, 13322); \" class=\"v2\">Active use score 14:49h</a><div class=\"popover top\" id=\"battery-popover\" style=\"display: none;\"></div>\n</div>"
+                },
+                "EU LABEL": {
+                    "Energy": "Class B",
+                    "Battery": "44:54h endurance, 2000 cycles",
+                    "Free fall": "Class A (270 falls)",
+                    "Repairability": "Class C"
+                }
+            },
+            "sourceUrl": "https://www.gsmarena.com/samsung_galaxy_s25_ultra-13322.php",
+            "fetchedAt": "2026-08-01"
+        },
+        {
+            "slug": "apple_iphone_18_pro_max-14716",
+            "brand": "Apple",
+            "name": "Apple iPhone 18 Pro Max",
+            "category": "phone",
+            "imageUrl": "https://fdn2.gsmarena.com/vv/pics/apple/apple-iphone-18-pro-max-11.jpg",
+            "thumbUrl": "https://fdn2.gsmarena.com/vv/pics/apple/apple-iphone-18-pro-max-11.jpg",
+            "deviceImages": [
+                {
+                    "color": "Default",
+                    "url": "https://fdn2.gsmarena.com/vv/bigpic/apple-iphone-18-pro-max-r1.jpg"
+                },
+                {
+                    "color": "Default",
+                    "url": "https://fdn2.gsmarena.com/vv/pics/apple/apple-iphone-18-pro-max-11.jpg"
+                }
+            ],
+            "reviewUrl": null,
+            "releaseDate": "Not announced yet",
+            "dimensions": "240g, 9mm thickness",
+            "os": "iOS 27",
+            "storage": "256GB/512GB/2TB storage, no card slot",
+            "specifications": {
+                "Network": {
+                    "Technology": "<a href=\"#\" class=\"link-network-detail collapse\" data-spec=\"nettech\">GSM / HSPA / LTE / 5G</a>",
+                    "2G bands": "GSM 850 / 900 / 1800 / 1900",
+                    "3G bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+                    "4G bands": "LTE",
+                    "5G bands": "SA/NSA/Sub6 - International",
+                    "Speed": "HSPA, LTE, 5G",
+                    "Features": "SA/NSA/Sub6/mmWave - USA"
+                },
+                "Launch": {
+                    "Announced": "Not announced yet",
+                    "Status": "Rumored"
+                },
+                "Body": {
+                    "Dimensions": "9.0 mm thickness",
+                    "Weight": "240 g (8.47 oz)",
+                    "Build": "Glass front (Ceramic Shield 2), aluminum frame, aluminum back/ glass back (Ceramic Shield)",
+                    "SIM": "· Nano-SIM + <a href=\"glossary.php3?term=esim\">eSIM</a> + eSIM (max 2 at a time; International)\n· eSIM + eSIM (8 or more, max 2 at a time; USA)\n· Nano-SIM + Nano-SIM (China)",
+                    "Features": "IP68 dust tight and water resistant (immersible up to 6m for 30 min)\n\nApple Pay (Visa, MasterCard, AMEX certified)"
+                },
+                "Display": {
+                    "Type": "LTPO Super Retina XDR OLED, 120Hz, HDR10, Dolby Vision",
+                    "Size": "6.9 inches, 115.6 cm<sup>2</sup> (~90.7% screen-to-body ratio)",
+                    "Resolution": "1320 x 2868 pixels, 19.5:9 ratio (~460 ppi density)",
+                    "Protection": "Ceramic Shield 2",
+                    "Features": "Anti-reflective coating"
+                },
+                "Platform": {
+                    "OS": "iOS 27",
+                    "Chipset": "Apple A20 Pro (2 nm)",
+                    "CPU": "Hexa-core (2x GHz + 4x GHz)",
+                    "GPU": "Apple GPU (8-core graphics)"
+                },
+                "Memory": {
+                    "Card slot": "No",
+                    "Internal": "256GB 12GB RAM, 512GB 12GB RAM, 1TB 12GB RAM, 2TB 12GB RAM",
+                    "Features": "NVMe"
+                },
+                "Main Camera": {
+                    "Triple": "48 MP, f/1.6-4.0, 24mm (wide), 1/1.28\", 1.22µm, dual pixel PDAF, sensor-shift OIS\n\n48 MP, f/2.8, 100mm (periscope telephoto), 1/2.55\", 0.7µm, PDAF, 3D sensor‑shift OIS, 4x optical zoom\n\n48 MP, f/2.2, 13mm, 120˚ (ultrawide), 1/2.55\", 0.7µm, PDAF\n\nTOF 3D LiDAR scanner (depth)",
+                    "Features": "Dual-LED dual-tone flash, HDR (photo/panorama)",
+                    "Video": "4K@24/25/30/60/100/120fps, 1080p@25/30/60/120/240fps, 10-bit HDR, Dolby Vision HDR (up to 120fps), ProRes, ProRes RAW (up to 120fps), Apple Log 2, 3D (spatial) video/audio, stereo sound rec."
+                },
+                "Selfie camera": {
+                    "Single": "18 MP multi-aspect, f/1.9, 20mm (ultrawide), PDAF\n\nSL 3D, (depth/biometrics sensor)",
+                    "Features": "HDR, Dolby Vision HDR, 3D (spatial) audio, stereo sound rec., ProRes RAW, Apple Log 2",
+                    "Video": "4K@24/25/30/60fps, 1080p@25/30/60/120fps, gyro-EIS"
+                },
+                "Sound": {
+                    "Loudspeaker": "Yes, with stereo speakers",
+                    "3.5mm jack": "No"
+                },
+                "Comms": {
+                    "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6e/7, tri-band, hotspot",
+                    "Bluetooth": "6.0, A2DP, LE",
+                    "Positioning": "GPS (L1+L5), GLONASS, GALILEO, BDS, QZSS, NavIC",
+                    "NFC": "Yes",
+                    "Radio": "No",
+                    "USB": "USB Type-C 3.2 Gen 2, DisplayPort"
+                },
+                "Features": {
+                    "Sensors": "Face ID, accelerometer, gyro, proximity, compass, barometer",
+                    "Features": "Ultra Wideband (UWB) support (gen2 chip)\n\nEmergency SOS, Messages and Find My via satellite"
+                },
+                "Battery": {
+                    "Type": "Market-dependent versions:\n· Li-Ion 5391 mAh - Nano SIM model\n· Li-Ion 5567 mAh - eSIM only model",
+                    "Charging": "Wired, PD3.2, AVS, 50% in 20 min\n\n25W wireless MagSafe/Qi2, 50% in 30 min (15W - China)\n\n4.5W reverse wired"
+                },
+                "Misc": {
+                    "Colors": "Coffee Brown, Purple, Burgundy"
+                }
+            },
+            "sourceUrl": "https://www.gsmarena.com/apple_iphone_18_pro_max-14716.php",
+            "fetchedAt": "2026-08-01"
+        }
+    ]
+}

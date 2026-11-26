@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+  <defs>
+    <linearGradient id="geminiSpark" x1="3" y1="2" x2="21" y2="22" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#6FA8FF"/>
+      <stop offset="0.45" stop-color="#8B6CFF"/>
+      <stop offset="1" stop-color="#E07A8A"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#geminiSpark)" d="M12 1.6c.55 4.35 2.55 8.15 6.85 10.4C14.55 14.25 12.55 18.05 12 22.4 11.45 18.05 9.45 14.25 5.15 12 9.45 9.75 11.45 5.95 12 1.6Z"/>
+  <path fill="url(#geminiSpark)" d="M18.35 3.2c.22 1.72.98 3.18 2.55 4.05-1.57.87-2.33 2.33-2.55 5.05-.22-1.72-.98-3.18-2.55-4.05 1.57-.87 2.33-2.33 2.55-5.05Z"/>
+</svg>
